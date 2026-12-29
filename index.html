@@ -1,217 +1,2889 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
-<title>Bansal Medical Store</title>
-<meta name="claude:viewport-fit-sides" content="cover">
-<meta name="claude:search" content="3D website preview for Bansal Medical Store, a pharmacy in Krishna Nagar, Mathura. Scroll through a shopfront and product categories, then prepare a WhatsApp enquiry. Deep green, white and brass, built with Three.js.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@700&family=Anek+Latin:wdth,wght@75..125,400..800&display=swap">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bansal Medical Store | Krishna Nagar Chowk, Mathura</title>
+<meta name="description" content="Bansal Medical Store has served Mathura from Krishna Nagar Chowk near Ramlila Maidan for over 50 years. Retail and wholesale medicines, medical instruments, diagnostic kits and surgical supplies.">
+<meta property="og:title" content="Bansal Medical Store | Mathura">
+<meta property="og:description" content="Serving Mathura for over 50 years. Medicines, medical instruments, diagnostic kits and surgical supplies at Krishna Nagar Chowk, retail and wholesale.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_IN">
+<meta name="theme-color" content="#127350">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@600;700&family=Anek+Latin:wdth,wght@75..125,400..800&display=swap">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Pharmacy",
+  "name": "Bansal Medical Store",
+  "alternateName": "बंसल मेडिकल स्टोर",
+  "telephone": "+918979031425",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Krishna Nagar Chowk, near Ramlila Maidan",
+    "addressLocality": "Mathura",
+    "addressRegion": "Uttar Pradesh",
+    "postalCode": "281004",
+    "addressCountry": "IN"
+  },
+  "hasMap": "https://www.google.com/maps/search/?api=1&query=Bansal+Medical+Store+Krishna+Nagar+Mathura",
+  "description": "Serving Mathura for over 50 years with retail and wholesale medicines, medical instruments, diagnostic kits and surgical supplies."
+}
+</script>
 <style>
-/* Layout: fixed 3D stage, one scene per scroll section; text left on wide screens, bottom on phones */
-:root{--ground:#ffffff;--panel:rgba(255,255,255,.9);--ink:#10382b;--soft:#4a665b;--brass:#12805a;--line:#d5eade;--f:'Anek Latin',system-ui,sans-serif;color-scheme:light}
-body{background:var(--ground);color:var(--ink);font:400 17px/1.55 var(--f)}
-#stage{position:fixed;inset:0;width:100%;height:100%;z-index:0}
-main,header{position:relative;z-index:1}
-.stock{background:#f5faf7;padding-block:64px}.stock>div{max-width:1100px;margin:0 auto}.stock label{max-width:420px}
-.stock>div{max-width:820px}
-.tablewrap{margin-top:20px;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;box-shadow:0 18px 50px rgba(16,56,43,.08)}
-table{width:100%;border-collapse:collapse;text-align:left}
-thead th{background:#12805a;color:#fff;font-size:15px;padding:14px 16px}
-tbody th,td{padding:13px 16px;border-top:1px solid var(--line);vertical-align:middle}
-tbody tr:nth-child(even){background:#f7fbf9}tbody tr:hover{background:#eaf6f0}
-tbody th{font-weight:700}small{display:block;font-weight:400;font-size:13px;color:var(--soft)}
-th:last-child,td:last-child{width:1%;white-space:nowrap}
-.st{display:inline-flex;align-items:center;gap:7px;padding:4px 11px;border-radius:99px;font-size:13px;font-weight:700;background:#dcf0e5;color:#0d5c3f}
-.st::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}td:nth-child(2){width:1%;white-space:nowrap}time{font-size:14px;color:var(--soft);font-variant-numeric:tabular-nums}
-@media (max-width:600px){thead th,tbody th,td{padding-left:10px;padding-right:10px}thead th{font-size:12px}tbody th,td{padding-left:8px;padding-right:8px}tbody th{font-size:14px}.st{padding:3px 8px;font-size:12px;gap:5px}time{font-size:12px}thead th:last-child{white-space:normal}td:nth-child(3){white-space:nowrap}.st{font-size:11px;padding:3px 6px}}
-.st.out{background:#fdeae7;color:#a12f22}
-header{position:sticky;top:env(safe-area-inset-top,0px);z-index:2;flex-wrap:wrap;background:rgba(255,255,255,.95);border-bottom:1px solid var(--line)}
-header .btn{min-height:44px;padding:0 14px;font-size:15px}
-#about,#enquire,#stock{scroll-margin-top:110px}
-@media (max-width:600px){header{padding-block:10px;gap:8px}header nav{width:100%;flex-wrap:nowrap;gap:8px}header nav .btn{flex:1 1 auto;padding:0 6px;font-size:14px;white-space:nowrap}}
-.about{background:#fff;padding-block:64px}
-.about>div{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:36px}
-dl{margin:0}dt{font-weight:700}dd{margin:0 0 14px;color:var(--soft);border-bottom:1px solid var(--line);padding-bottom:10px}
-.gallery{background:#f5faf7;padding-block:64px}
-.shots{display:grid;grid-template-columns:1fr;gap:18px;max-width:1100px;margin:0 auto}
-.shots h2{grid-column:1/-1}
-@media (min-width:760px){.shots{grid-template-columns:repeat(3,minmax(0,1fr))}.ask{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:14px;padding:24px;border-radius:6px;background:var(--brass);color:#fff;font-size:22px;font-weight:700}.ask a{background:#fff;color:#10382b;border-color:#fff}}
-figure{margin:0;background:#fff;border:1px solid var(--line);border-radius:6px;overflow:hidden}
-figure img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
-figcaption{padding:12px 16px;font-weight:700}
-body::after{content:"";position:fixed;inset:0;pointer-events:none;background:none}
-#bar{position:fixed;left:0;top:env(safe-area-inset-top,0px);height:3px;width:100%;background:#f2a93b;transform-origin:0 50%;transform:scaleX(0);z-index:3}
-.btn{transition:transform .2s,box-shadow .2s}.btn:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(18,128,90,.22)}
-@media (prefers-reduced-motion:reduce){.btn{transition:none}}
-.g{padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
-header{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-block:16px;font-weight:700;font-stretch:115%}
-a{color:var(--brass)}
-.scene{min-height:100vh;min-height:100svh;display:flex;align-items:flex-end;padding-block:24px;box-sizing:border-box}
-.card{width:100%;max-width:460px;background:var(--panel);border:1px solid var(--line);border-radius:4px;padding:24px;box-sizing:border-box;backdrop-filter:blur(10px)}
-@media (min-width:860px){.scene{align-items:center;padding-left:7vw}.card{padding:36px}}
-h1,h2{margin:0 0 14px;line-height:1.02;font-stretch:80%;font-weight:800;text-wrap:balance}
-h1{font-size:clamp(40px,6vw,68px)}h2{font-size:clamp(34px,4.4vw,48px)}
-p{margin:0 0 18px;color:var(--soft)}
-.row{display:flex;flex-wrap:wrap;gap:10px}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:3px;border:1px solid var(--brass);background:transparent;color:var(--ink);font:600 16px var(--f);text-decoration:none;cursor:pointer}
-.btn.main{background:var(--brass);color:#fff}
-.card{box-shadow:0 18px 50px rgba(16,56,43,.10)}
-:focus-visible{outline:3px solid #10382b;outline-offset:2px}
-label{display:block;font-weight:600;font-size:14px;margin-bottom:10px}
-input,textarea{display:block;width:100%;box-sizing:border-box;margin-top:4px;padding:11px 12px;font:16px var(--f);color:var(--ink);background:#fff;border:1px solid #6d897d;border-radius:3px}
-.tel{font-size:30px;font-weight:700;color:var(--ink);user-select:all;margin-bottom:8px}
-footer{background:#f1f9f4;padding-block:32px;font-size:14px;color:var(--soft);position:relative;z-index:1}
+/* Heritage Apothecary Emerald & Brass Design System */
+:root {
+  --bg: #ffffff;
+  --surface: #f3f9f5;
+  --surface-tint: #eaf4ee;
+  --panel: rgba(255, 255, 255, 0.84);
+  --panel-strong: rgba(255, 255, 255, 0.94);
+  --ink: #0f3326;
+  --muted: #446357;
+  --emerald: #127350;
+  --emerald-dark: #0d5a3e;
+  --emerald-soft: #dcf0e5;
+  --brass: #c4933f;
+  --brass-ink: #7a5718;
+  --brass-soft: #fbf4e4;
+  --danger-bg: #fdebe8;
+  --danger-ink: #9c2d20;
+  --rx-bg: #eef2fb;
+  --rx-ink: #24457a;
+  --line: #cfe5d8;
+  --line-strong: #9abfae;
+  --radius: 8px;
+  --radius-pill: 999px;
+  --header-h: 68px;
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --shadow-card: 0 22px 54px -18px rgba(15, 51, 38, 0.16), 0 2px 10px rgba(15, 51, 38, 0.05);
+  --shadow-elev: 0 14px 34px -12px rgba(15, 51, 38, 0.14);
+  --font-latin: 'Anek Latin', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-deva: 'Anek Devanagari', 'Anek Latin', system-ui, sans-serif;
+  color-scheme: light;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--header-h) + env(safe-area-inset-top, 0px) + 18px);
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 400 17px/1.55 var(--font-latin);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+[hidden]:not([hidden="until-found"]) { display: none !important; }
+img { max-width: 100%; display: block; }
+a { color: var(--emerald); }
+button { font-family: inherit; }
+
+/* Fixed 3D Stage & Calm Reading Dimmer */
+#stage {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  opacity: 1;
+  transition: opacity 250ms var(--ease-out);
+  pointer-events: none;
+}
+body.band-active #stage {
+  opacity: 0.22;
+}
+#stage-veil {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background: linear-gradient(90deg, rgba(255, 255, 255, 0.14) 0%, rgba(255, 255, 255, 0) 45%);
+}
+main, footer { position: relative; z-index: 1; }
+
+/* Brass Scroll Progress Hairline */
+#bar {
+  position: fixed;
+  left: 0;
+  top: env(safe-area-inset-top, 0px);
+  height: 2px;
+  width: 100%;
+  background: linear-gradient(90deg, var(--emerald) 0%, var(--brass) 65%, #d6a958 100%);
+  transform-origin: 0 50%;
+  transform: scaleX(0);
+  z-index: 40;
+  pointer-events: none;
+}
+
+/* Gutter & Containers */
+.gutter {
+  padding-left: max(20px, env(safe-area-inset-left, 0px));
+  padding-right: max(20px, env(safe-area-inset-right, 0px));
+}
+.wrap {
+  max-width: 1120px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+/* Focus Ring */
+:focus-visible {
+  outline: 2px solid var(--emerald);
+  outline-offset: 2px;
+}
+
+/* Visually Hidden (Screen Readers) */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Skip Link */
+.skip-link {
+  position: fixed;
+  left: 12px;
+  top: -80px;
+  z-index: 100;
+  background: var(--ink);
+  color: #fff;
+  padding: 10px 16px;
+  border-radius: var(--radius);
+  font-weight: 600;
+  text-decoration: none;
+  transition: transform 180ms var(--ease-out);
+}
+.skip-link:focus { transform: translateY(96px); }
+
+/* Apple-style Translucent Sticky Header */
+.site-header {
+  position: sticky;
+  top: env(safe-area-inset-top, 0px);
+  z-index: 30;
+  height: var(--header-h);
+  display: flex;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.8);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+  backdrop-filter: blur(20px) saturate(180%);
+  border-bottom: 1px solid rgba(207, 229, 216, 0.8);
+  transition: background-color 200ms var(--ease-out), border-color 200ms var(--ease-out), box-shadow 200ms var(--ease-out);
+}
+.site-header.scrolled {
+  background: rgba(255, 255, 255, 0.9);
+  border-bottom-color: var(--line);
+  box-shadow: 0 6px 24px -14px rgba(15, 51, 38, 0.16);
+}
+@media (prefers-reduced-transparency: reduce) {
+  .site-header {
+    background: #ffffff;
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+}
+.header-inner {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: var(--ink);
+  min-width: 0;
+  flex-shrink: 0;
+}
+.brand-mark {
+  width: 34px;
+  height: 34px;
+  border-radius: var(--radius);
+  background: var(--emerald);
+  color: #ffffff;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.25), 0 0 0 1px rgba(196, 147, 63, 0.45);
+}
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.08;
+  min-width: 0;
+}
+.brand-en {
+  font-weight: 700;
+  font-size: 16px;
+  font-stretch: 105%;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+}
+.brand-hi {
+  display: none;
+  font-family: var(--font-deva);
+  font-weight: 600;
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 2px;
+  white-space: nowrap;
+}
+@media (min-width: 960px) {
+  .brand-en { font-size: 17px; }
+  .brand-hi { display: block; }
+}
+.site-nav {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: nowrap;
+}
+.nav-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  padding: 0 12px;
+  border-radius: var(--radius);
+  text-decoration: none;
+  color: var(--ink);
+  font-weight: 600;
+  font-size: 15px;
+  white-space: nowrap;
+  transition: background-color 180ms var(--ease-out), color 180ms var(--ease-out), transform 140ms var(--ease-out);
+}
+.nav-link:active { transform: scale(0.97); }
+.nav-link.hide-sm { display: none; }
+@media (min-width: 680px) {
+  .nav-link.hide-sm { display: inline-flex; }
+}
+@media (hover: hover) and (pointer: fine) {
+  .nav-link:hover {
+    background: var(--surface-tint);
+    color: var(--emerald-dark);
+  }
+}
+
+/* Unified Buttons (8px radius, crisp :active press) */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 46px;
+  padding: 0 20px;
+  border-radius: var(--radius);
+  border: 1px solid var(--line-strong);
+  background: #ffffff;
+  color: var(--ink);
+  font: 600 15px/1 var(--font-latin);
+  text-decoration: none;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: transform 140ms var(--ease-out), background-color 180ms var(--ease-out), border-color 180ms var(--ease-out), color 180ms var(--ease-out), box-shadow 180ms var(--ease-out);
+}
+.btn:active { transform: scale(0.97); }
+.btn.main {
+  background: var(--emerald);
+  border-color: var(--emerald);
+  color: #ffffff;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.2), 0 6px 18px -8px rgba(18, 115, 80, 0.55);
+}
+.btn.subtle {
+  background: var(--surface);
+  border-color: var(--line);
+  color: var(--ink);
+}
+.btn.sm {
+  min-height: 36px;
+  padding: 0 13px;
+  font-size: 14px;
+}
+.site-nav .btn {
+  min-height: 40px;
+  padding: 0 14px;
+  font-size: 14px;
+}
+@media (hover: hover) and (pointer: fine) {
+  .btn:hover {
+    border-color: var(--emerald);
+    color: var(--emerald-dark);
+    box-shadow: 0 8px 20px -10px rgba(15, 51, 38, 0.22);
+  }
+  .btn.main:hover {
+    background: var(--emerald-dark);
+    border-color: var(--emerald-dark);
+    color: #ffffff;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22), 0 10px 24px -10px rgba(15, 51, 38, 0.45);
+  }
+  .btn.subtle:hover {
+    background: var(--surface-tint);
+    border-color: var(--emerald);
+  }
+}
+
+/* Typography */
+h1, h2, h3 {
+  margin: 0;
+  color: var(--ink);
+  font-stretch: 82%;
+  text-wrap: balance;
+}
+h1 {
+  font-size: clamp(36px, 5.2vw, 60px);
+  line-height: 1.03;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+}
+h2 {
+  font-size: clamp(29px, 3.8vw, 44px);
+  line-height: 1.06;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+h3 {
+  font-size: 18px;
+  line-height: 1.25;
+  font-weight: 700;
+  font-stretch: 95%;
+}
+p {
+  margin: 0 0 16px;
+  color: var(--muted);
+}
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+/* Scene Rail Dots (Desktop Right Edge, dots only, zero numbering) */
+.scene-rail {
+  position: fixed;
+  right: max(18px, env(safe-area-inset-right, 0px));
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 20;
+  display: none;
+  flex-direction: column;
+  gap: 12px;
+  padding: 10px 7px;
+  border-radius: var(--radius-pill);
+  background: rgba(255, 255, 255, 0.72);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(207, 229, 216, 0.85);
+  box-shadow: 0 8px 24px -10px rgba(15, 51, 38, 0.14);
+}
+@media (min-width: 960px) {
+  .scene-rail { display: flex; }
+}
+.rail-dot {
+  width: 9px;
+  height: 9px;
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius-pill);
+  background: rgba(15, 51, 38, 0.24);
+  cursor: pointer;
+  transition: transform 180ms var(--ease-out), background-color 180ms var(--ease-out), height 180ms var(--ease-out);
+}
+.rail-dot.active {
+  background: var(--emerald);
+  height: 22px;
+  box-shadow: 0 0 0 2px rgba(196, 147, 63, 0.4);
+}
+.rail-dot:active { transform: scale(0.92); }
+@media (hover: hover) and (pointer: fine) {
+  .rail-dot:not(.active):hover { background: var(--brass); }
+}
+
+/* 3D Scroll Scenes */
+.scene {
+  min-height: 96svh;
+  display: flex;
+  align-items: flex-end;
+  padding-block: 28px;
+}
+.scene.hero {
+  min-height: calc(100dvh - var(--header-h));
+  padding-top: 24px;
+  padding-bottom: 32px;
+}
+.scene-card {
+  position: relative;
+  width: 100%;
+  max-width: 470px;
+  background: var(--panel);
+  -webkit-backdrop-filter: blur(18px) saturate(160%);
+  backdrop-filter: blur(18px) saturate(160%);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 24px;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.85), var(--shadow-card);
+  overflow: hidden;
+}
+.scene-card::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: 2px;
+  background: linear-gradient(90deg, var(--emerald) 0%, var(--brass) 100%);
+  opacity: 0.72;
+}
+.scene-card h1, .scene-card h2 { margin-bottom: 12px; }
+.scene-card p { font-size: 16px; margin-bottom: 20px; }
+.scene-card p:last-child { margin-bottom: 0; }
+.scene-card.wide { max-width: 520px; }
+@media (prefers-reduced-transparency: reduce) {
+  .scene-card {
+    background: #ffffff;
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+}
+@media (min-width: 860px) {
+  .scene {
+    align-items: center;
+    padding-left: max(20px, 6.5vw);
+  }
+  .scene-card { padding: 34px; }
+}
+
+/* Solid Reading Bands */
+.band {
+  position: relative;
+  z-index: 2;
+  padding-block: 76px;
+  border-top: 1px solid var(--line);
+}
+.band.white { background: rgba(255, 255, 255, 0.96); }
+.band.mint { background: rgba(243, 249, 245, 0.97); }
+.band-head {
+  margin-bottom: 32px;
+  max-width: 680px;
+}
+.band-head p { margin: 10px 0 0; font-size: 16px; }
+.eyebrow-brass {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 12px;
+  border-radius: var(--radius-pill);
+  background: var(--brass-soft);
+  border: 1px solid rgba(196, 147, 63, 0.45);
+  color: var(--brass-ink);
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+.eyebrow-brass::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--brass);
+}
+
+/* Heritage About & 2x2 Credentials Grid */
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 36px;
+  align-items: start;
+}
+@media (min-width: 880px) {
+  .about-grid {
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+    gap: 48px;
+  }
+}
+.about-story h2 { margin-bottom: 14px; }
+.about-story p { font-size: 17px; max-width: 58ch; }
+.tag-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 20px 0 26px;
+  padding: 0;
+  list-style: none;
+}
+.tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 13px;
+  border-radius: var(--radius);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 600;
+}
+.cred-panel {
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 20px;
+  box-shadow: var(--shadow-elev);
+}
+.cred-panel-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding-bottom: 14px;
+  margin-bottom: 16px;
+  border-bottom: 1px solid var(--line);
+}
+.cred-panel-title h3 { font-size: 16px; }
+.cred-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+@media (min-width: 520px) {
+  .cred-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+.cred-tile {
+  padding: 14px 16px;
+  border-radius: var(--radius);
+  background: var(--surface);
+  border: 1px solid var(--line);
+}
+.cred-tile.full { grid-column: 1 / -1; }
+.cred-label {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+.cred-value {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--brass-ink);
+}
+.cred-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--brass);
+  flex-shrink: 0;
+}
+.cred-sub {
+  margin-top: 4px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+/* Status Pills */
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.pill::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+}
+.pill.in { background: var(--emerald-soft); color: #0c553b; }
+.pill.out { background: var(--danger-bg); color: var(--danger-ink); }
+.pill.rx { background: var(--rx-bg); color: var(--rx-ink); }
+.pill.rx::before { display: none; }
+.pill.pending { background: var(--brass-soft); color: var(--brass-ink); }
+
+/* Interactive Stock Checker */
+.stock-wrap {
+  max-width: 960px;
+  margin: 0 auto;
+}
+.sample-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 12px 14px;
+  border-radius: var(--radius);
+  background: var(--brass-soft);
+  border: 1px solid rgba(196, 147, 63, 0.42);
+  color: var(--ink);
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+.sample-note strong { color: var(--brass-ink); }
+.sample-note svg { flex-shrink: 0; margin-top: 2px; color: var(--brass-ink); }
+
+.stock-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-bottom: 18px;
+}
+@media (min-width: 720px) {
+  .stock-controls {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+.search-box {
+  position: relative;
+  width: 100%;
+  max-width: 380px;
+}
+.search-box svg.search-icon {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--muted);
+  pointer-events: none;
+}
+.search-box input {
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 40px 10px 38px;
+  font: 15px var(--font-latin);
+  color: var(--ink);
+  background: #ffffff;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius);
+  transition: border-color 180ms var(--ease-out), box-shadow 180ms var(--ease-out);
+}
+.search-box input:focus {
+  outline: none;
+  border-color: var(--emerald);
+  box-shadow: 0 0 0 3px rgba(18, 115, 80, 0.14);
+}
+.search-clear {
+  position: absolute;
+  right: 6px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 32px;
+  height: 32px;
+  border: 0;
+  border-radius: var(--radius);
+  background: transparent;
+  color: var(--muted);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  transition: background-color 160ms var(--ease-out), color 160ms var(--ease-out);
+}
+@media (hover: hover) and (pointer: fine) {
+  .search-clear:hover { background: var(--surface-tint); color: var(--ink); }
+}
+
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+.filter-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 36px;
+  padding: 0 13px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--line-strong);
+  background: #ffffff;
+  color: var(--ink);
+  font: 600 13px/1 var(--font-latin);
+  cursor: pointer;
+  transition: background-color 160ms var(--ease-out), border-color 160ms var(--ease-out), color 160ms var(--ease-out), transform 140ms var(--ease-out);
+}
+.filter-pill:active { transform: scale(0.97); }
+.filter-pill .cnt {
+  display: inline-grid;
+  place-items: center;
+  min-width: 20px;
+  height: 18px;
+  padding: 0 5px;
+  border-radius: var(--radius-pill);
+  background: var(--surface-tint);
+  color: var(--muted);
+  font-size: 11px;
+  font-variant-numeric: tabular-nums;
+}
+.filter-pill.active {
+  background: var(--emerald);
+  border-color: var(--emerald);
+  color: #ffffff;
+}
+.filter-pill.active .cnt {
+  background: rgba(255, 255, 255, 0.22);
+  color: #ffffff;
+}
+@media (hover: hover) and (pointer: fine) {
+  .filter-pill:not(.active):hover {
+    border-color: var(--emerald);
+    color: var(--emerald-dark);
+  }
+}
+
+.stock-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+  color: var(--muted);
+  margin-bottom: 10px;
+  font-variant-numeric: tabular-nums;
+}
+
+.tablewrap {
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow-elev);
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+thead th {
+  background: var(--emerald);
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  padding: 13px 16px;
+}
+tbody th, tbody td {
+  padding: 13px 16px;
+  border-top: 1px solid var(--line);
+  vertical-align: middle;
+}
+tbody tr:nth-child(even) { background: #f8fcfa; }
+@media (hover: hover) and (pointer: fine) {
+  tbody tr:hover { background: #ecf6f0; }
+}
+tbody th { font-weight: 700; font-size: 15px; }
+.med-sub {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 3px;
+  font-weight: 400;
+  font-size: 13px;
+  color: var(--muted);
+}
+.med-date {
+  font-size: 13px;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+td.col-action { width: 1%; white-space: nowrap; text-align: right; }
+td.col-status { width: 1%; white-space: nowrap; }
+td.col-date { width: 1%; white-space: nowrap; }
+th.col-action { text-align: right; }
+
+@media (max-width: 680px) {
+  thead { display: none; }
+  table, tbody, tr, th, td { display: block; width: 100%; }
+  tbody tr {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    grid-template-areas:
+      "name status"
+      "date action";
+    gap: 8px 12px;
+    padding: 14px 16px;
+    border-top: 1px solid var(--line);
+    align-items: center;
+  }
+  tbody tr:first-child { border-top: 0; }
+  tbody th, tbody td {
+    padding: 0;
+    border: 0;
+    width: auto;
+  }
+  tbody th { grid-area: name; }
+  td.col-status { grid-area: status; justify-self: end; }
+  td.col-date { grid-area: date; }
+  td.col-action { grid-area: action; justify-self: end; }
+}
+
+.empty-state {
+  padding: 40px 24px;
+  text-align: center;
+}
+.empty-state h3 { margin-bottom: 6px; }
+.empty-state p { max-width: 44ch; margin: 0 auto 18px; font-size: 15px; }
+
+/* At-a-Glance Gallery & Lightbox */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+}
+@media (min-width: 620px) {
+  .gallery-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (min-width: 960px) {
+  .gallery-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+.gallery-card {
+  margin: 0;
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 8px 24px -14px rgba(15, 51, 38, 0.14);
+}
+.gallery-trigger {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: var(--surface-tint);
+  cursor: pointer;
+  overflow: hidden;
+  text-align: left;
+}
+.gallery-trigger:active img { transform: scale(0.985); }
+.gallery-media {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  background: linear-gradient(135deg, #ecf5f0 0%, #dfeee6 100%);
+  display: grid;
+  place-items: center;
+  color: var(--muted);
+  font-size: 13px;
+}
+.gallery-media img {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity 240ms var(--ease-out), transform 260ms var(--ease-out);
+}
+.gallery-media img.loaded { opacity: 1; }
+.gallery-placeholder {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  font-weight: 600;
+  color: var(--muted);
+}
+.gallery-zoom {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  z-index: 2;
+  width: 34px;
+  height: 34px;
+  border-radius: var(--radius);
+  background: rgba(15, 51, 38, 0.78);
+  color: #ffffff;
+  display: grid;
+  place-items: center;
+  opacity: 0;
+  transform: translateY(4px);
+  transition: opacity 180ms var(--ease-out), transform 180ms var(--ease-out);
+}
+@media (hover: hover) and (pointer: fine) {
+  .gallery-trigger:hover .gallery-media img.loaded { transform: scale(1.035); }
+  .gallery-trigger:hover .gallery-zoom { opacity: 1; transform: translateY(0); }
+}
+.gallery-cap {
+  padding: 13px 16px;
+  border-top: 1px solid var(--line);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.gallery-cap strong { font-size: 15px; color: var(--ink); }
+.gallery-cap span { font-size: 12px; color: var(--muted); }
+.gallery-cta {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 28px;
+  border-radius: var(--radius);
+  background: var(--emerald);
+  border: 1px solid var(--emerald-dark);
+  color: #ffffff;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.16), var(--shadow-elev);
+}
+.gallery-cta h3 { color: #ffffff; font-size: 24px; }
+.gallery-cta p { color: rgba(255, 255, 255, 0.88); margin: 0; font-size: 15px; }
+.gallery-cta .btn {
+  background: #ffffff;
+  border-color: #ffffff;
+  color: var(--ink);
+}
+@media (hover: hover) and (pointer: fine) {
+  .gallery-cta .btn:hover { background: var(--surface); color: var(--emerald-dark); }
+}
+
+/* Bilingual WhatsApp Enquiry Section */
+.enquire-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+@media (min-width: 780px) {
+  .enquire-grid {
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+    gap: 28px;
+    align-items: start;
+  }
+}
+.scene-card.enquire-card { max-width: 820px; }
+.segmented {
+  display: inline-flex;
+  padding: 3px;
+  border-radius: var(--radius-pill);
+  background: var(--surface-tint);
+  border: 1px solid var(--line);
+  gap: 2px;
+}
+.seg-btn {
+  min-height: 32px;
+  padding: 0 13px;
+  border: 0;
+  border-radius: var(--radius-pill);
+  background: transparent;
+  color: var(--muted);
+  font: 600 13px/1 var(--font-latin);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 180ms var(--ease-out), color 180ms var(--ease-out), box-shadow 180ms var(--ease-out), transform 140ms var(--ease-out);
+}
+.seg-btn:active { transform: scale(0.97); }
+.seg-btn.active {
+  background: #ffffff;
+  color: var(--ink);
+  box-shadow: 0 2px 6px rgba(15, 51, 38, 0.12);
+}
+.field {
+  margin-bottom: 14px;
+}
+.field label {
+  display: block;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 5px;
+}
+.field input,
+.field textarea {
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 12px;
+  font: 15px var(--font-latin);
+  color: var(--ink);
+  background: #ffffff;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius);
+  transition: border-color 180ms var(--ease-out), box-shadow 180ms var(--ease-out);
+}
+.field textarea { min-height: 76px; resize: vertical; }
+.field input:focus,
+.field textarea:focus {
+  outline: none;
+  border-color: var(--emerald);
+  box-shadow: 0 0 0 3px rgba(18, 115, 80, 0.14);
+}
+.field input[aria-invalid="true"] {
+  border-color: var(--danger-ink);
+  box-shadow: 0 0 0 3px rgba(156, 45, 32, 0.12);
+}
+.field-err {
+  margin-top: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--danger-ink);
+}
+.preview-box {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 16px;
+}
+.preview-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+.preview-head span {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: var(--muted);
+}
+.preview-msg {
+  margin: 0 0 14px;
+  padding: 13px 14px;
+  border-radius: var(--radius);
+  background: #ffffff;
+  border: 1px solid var(--line);
+  font: 400 14px/1.5 var(--font-latin);
+  color: var(--ink);
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+.preview-note {
+  font-size: 12px;
+  color: var(--muted);
+  margin: 10px 0 0;
+}
+
+/* Contact Card */
+.tel-display {
+  display: inline-block;
+  font-size: clamp(26px, 4vw, 32px);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  user-select: all;
+  text-decoration: none;
+  margin-bottom: 6px;
+  font-variant-numeric: tabular-nums;
+}
+.contact-meta {
+  display: grid;
+  gap: 8px;
+  margin: 14px 0 20px;
+  padding: 14px 16px;
+  border-radius: var(--radius);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  font-size: 14px;
+}
+.contact-meta strong { color: var(--ink); }
+
+/* Footer */
+.site-footer {
+  position: relative;
+  z-index: 2;
+  background: var(--surface);
+  border-top: 1px solid var(--line);
+  padding-block: 40px 28px;
+  color: var(--muted);
+  font-size: 14px;
+}
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--line);
+}
+@media (min-width: 720px) {
+  .footer-grid { grid-template-columns: 1.5fr 1fr 1fr; }
+}
+.footer-brand {
+  font-weight: 700;
+  font-size: 17px;
+  color: var(--ink);
+  margin-bottom: 4px;
+}
+.footer-hi {
+  font-family: var(--font-deva);
+  font-weight: 600;
+  color: var(--emerald-dark);
+  margin-bottom: 8px;
+}
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 6px;
+}
+.footer-links a {
+  text-decoration: none;
+  color: var(--muted);
+  font-weight: 600;
+}
+@media (hover: hover) and (pointer: fine) {
+  .footer-links a:hover { color: var(--emerald-dark); }
+}
+.footer-bottom {
+  padding-top: 18px;
+  font-size: 13px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+/* Mobile Sticky Bottom Bar (< 768px) */
+.mobile-bar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 32;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+  padding: 8px max(12px, env(safe-area-inset-right, 0px)) calc(8px + env(safe-area-inset-bottom, 0px)) max(12px, env(safe-area-inset-left, 0px));
+  background: rgba(255, 255, 255, 0.9);
+  -webkit-backdrop-filter: blur(18px) saturate(180%);
+  backdrop-filter: blur(18px) saturate(180%);
+  border-top: 1px solid var(--line);
+}
+.mobile-bar a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 44px;
+  border-radius: var(--radius);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--ink);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  transition: transform 140ms var(--ease-out);
+}
+.mobile-bar a:active { transform: scale(0.97); }
+.mobile-bar a.primary {
+  background: var(--emerald);
+  border-color: var(--emerald);
+  color: #ffffff;
+}
+@media (min-width: 768px) {
+  .mobile-bar { display: none; }
+}
+@media (max-width: 767px) {
+  .site-footer { padding-bottom: calc(88px + env(safe-area-inset-bottom, 0px)); }
+}
+
+/* Accessible Modal Base (Lightbox & QR Standee) */
+.modal {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: max(16px, env(safe-area-inset-top, 0px)) max(16px, env(safe-area-inset-right, 0px)) max(16px, env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px));
+  background: rgba(15, 51, 38, 0.62);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 200ms var(--ease-out);
+}
+.modal.open {
+  opacity: 1;
+  pointer-events: auto;
+}
+.modal-dialog {
+  position: relative;
+  width: 100%;
+  max-height: 90dvh;
+  overflow: auto;
+  background: #ffffff;
+  border-radius: var(--radius);
+  border: 1px solid var(--line);
+  box-shadow: 0 30px 70px -20px rgba(15, 51, 38, 0.45);
+  transform: scale(0.96);
+  transition: transform 220ms var(--ease-out);
+}
+.modal.open .modal-dialog { transform: scale(1); }
+.modal-close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 5;
+  width: 38px;
+  height: 38px;
+  border-radius: var(--radius);
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, 0.94);
+  color: var(--ink);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  transition: background-color 160ms var(--ease-out), transform 140ms var(--ease-out);
+}
+.modal-close:active { transform: scale(0.97); }
+@media (hover: hover) and (pointer: fine) {
+  .modal-close:hover { background: var(--surface-tint); }
+}
+
+/* Lightbox Dialog */
+.lightbox-dialog { max-width: 820px; padding: 16px; }
+.lightbox-img-wrap {
+  aspect-ratio: 4 / 3;
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: var(--surface-tint);
+  display: grid;
+  place-items: center;
+}
+.lightbox-img-wrap img { width: 100%; height: 100%; object-fit: cover; }
+.lightbox-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 14px;
+}
+
+/* QR Counter Standee Modal */
+.standee-dialog { max-width: 480px; padding: 24px; }
+.standee-card {
+  position: relative;
+  border-radius: var(--radius);
+  border: 2px solid var(--emerald);
+  background: #ffffff;
+  overflow: hidden;
+  text-align: center;
+  box-shadow: inset 0 0 0 4px rgba(196, 147, 63, 0.25);
+}
+.standee-top {
+  background: var(--emerald);
+  color: #ffffff;
+  padding: 20px 18px 16px;
+  border-bottom: 3px solid var(--brass);
+}
+.standee-hi {
+  font-family: var(--font-deva);
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+.standee-en {
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  margin-top: 4px;
+  color: rgba(255, 255, 255, 0.94);
+}
+.standee-body { padding: 20px 18px; }
+.qr-frame {
+  width: 196px;
+  height: 196px;
+  margin: 0 auto 14px;
+  padding: 10px;
+  border-radius: var(--radius);
+  border: 1px solid var(--line-strong);
+  background: #ffffff;
+  display: grid;
+  place-items: center;
+}
+.qr-frame img { width: 100%; height: 100%; object-fit: contain; }
+.qr-fallback {
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 600;
+}
+.qr-frame.offline img { display: none; }
+.qr-frame.offline .qr-fallback { display: flex; }
+.standee-addr {
+  font-size: 13px;
+  color: var(--muted);
+  margin: 0 0 8px;
+}
+.standee-phone {
+  font-size: 18px;
+  font-weight: 800;
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+.standee-note {
+  font-size: 12px;
+  color: var(--muted);
+  margin: 14px 0 16px;
+  text-align: left;
+  padding: 10px 12px;
+  background: var(--brass-soft);
+  border: 1px solid rgba(196, 147, 63, 0.4);
+  border-radius: var(--radius);
+}
+
+/* Sonner-style Accessible Toast */
+.toast-wrap {
+  position: fixed;
+  left: 50%;
+  bottom: 24px;
+  transform: translateX(-50%);
+  z-index: 80;
+  pointer-events: none;
+}
+@media (max-width: 767px) {
+  .toast-wrap { bottom: calc(74px + env(safe-area-inset-bottom, 0px)); }
+}
+.toast {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 11px 16px;
+  border-radius: var(--radius);
+  background: var(--ink);
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  box-shadow: 0 16px 38px -10px rgba(15, 51, 38, 0.42), 0 0 0 1px rgba(196, 147, 63, 0.45);
+  opacity: 0;
+  transform: translateY(10px) scale(0.96);
+  transition: opacity 200ms var(--ease-out), transform 220ms var(--ease-out);
+  white-space: nowrap;
+}
+.toast.show {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+.toast svg { color: #e4b866; flex-shrink: 0; }
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+/* Print Only Standee */
+@media print {
+  body > *:not(#qrModal) { display: none !important; }
+  #qrModal {
+    position: static;
+    background: #ffffff !important;
+    opacity: 1 !important;
+    padding: 0;
+  }
+  .standee-dialog {
+    box-shadow: none !important;
+    border: 0 !important;
+    max-width: 380px;
+    margin: 0 auto;
+    padding: 0;
+  }
+  .modal-close, .standee-actions, .standee-note { display: none !important; }
+}
 </style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
 <canvas id="stage" aria-hidden="true"></canvas>
+<div id="stage-veil" aria-hidden="true"></div>
 <div id="bar" aria-hidden="true"></div>
-<header class="g"><span>Bansal Medical Store</span><nav class="row" aria-label="Main"><a class="btn" href="#about">About pharmacy</a><a class="btn main" href="#stock">Check stock</a><a class="btn" href="#contact">Contact</a></nav></header>
-<main>
-<section class="scene g"><div class="card"><h1>Serving Mathura for over 50 years</h1><p>Medicines, medical instruments, diagnostic kits and surgical supplies at Krishna Nagar Chowk, retail and wholesale.</p><div class="row"><a class="btn main" href="#enquire">Enquire about a product</a><a class="btn" href="#medicines">Take the tour</a></div></div></section>
-<section class="scene g" id="medicines"><div class="card"><h2>Medicines</h2><p>Prescription and everyday medicines. Bring your prescription and our pharmacist will check it before dispensing.</p><a class="btn" href="#enquire">Ask about a medicine</a></div></section>
-<section class="scene g"><div class="card"><h2>Medical instruments</h2><p>Stethoscopes and other instruments for home care and clinic use.</p><a class="btn" href="#enquire">Ask about an instrument</a></div></section>
-<section class="scene g"><div class="card"><h2>Diagnostic kits</h2><p>Testing and monitoring kits. Ask us which ones are in stock.</p><a class="btn" href="#enquire">Ask about a kit</a></div></section>
-<section class="scene g"><div class="card"><h2>Surgical supplies</h2><p>Dressings and surgical items for patients, clinics and bulk buyers.</p><a class="btn" href="#enquire">Send a bulk enquiry</a></div></section>
-<section class="about g" id="about"><div>
-<div><h2>About the pharmacy</h2><p>Bansal Medical Store has served Mathura from Krishna Nagar Chowk, near Ramlila Maidan, for over 50 years. We supply medicines, medical instruments, diagnostic kits and surgical items, in retail and wholesale.</p><p>Stock changes daily, so please check with us before you travel.</p><a class="btn main" href="#stock">Check stock</a></div>
-<dl><dt>Drug licence number</dt><dd>Added after verification</dd><dt>Licence holder</dt><dd>Added after verification</dd><dt>Registered pharmacist</dt><dd>Added after verification</dd><dt>Pharmacist registration number</dt><dd>Added after verification</dd></dl>
-</div></section>
-<section class="stock g" id="stock"><div><h2>Medicine stock</h2><p>Sample list for preview. This is not the shop's actual stock.</p>
-<label for="find">Search medicines<input id="find" type="search"></label><p id="none" role="status" hidden>No medicine in this sample list matches.</p><div class="tablewrap"><table><thead><tr><th scope="col">Medicine</th><th scope="col">Availability</th><th scope="col">Last updated</th></tr></thead><tbody><tr><th scope="row">Paracetamol 500 mg<small>Tablet, fever and pain</small></th><td><span class="st">In stock</span></td><td><time datetime="2026-12-28">28 Dec<span class="yr"> 2026</span></time></td></tr><tr><th scope="row">Cetirizine 10 mg<small>Tablet, allergy</small></th><td><span class="st">In stock</span></td><td><time datetime="2026-12-28">28 Dec<span class="yr"> 2026</span></time></td></tr><tr><th scope="row">ORS sachet<small>Oral rehydration salts</small></th><td><span class="st">In stock</span></td><td><time datetime="2026-12-27">27 Dec<span class="yr"> 2026</span></time></td></tr><tr><th scope="row">Antacid gel<small>Syrup, acidity</small></th><td><span class="st">In stock</span></td><td><time datetime="2026-12-28">28 Dec<span class="yr"> 2026</span></time></td></tr><tr><th scope="row">Ibuprofen 400 mg<small>Tablet, pain relief</small></th><td><span class="st">In stock</span></td><td><time datetime="2026-12-26">26 Dec<span class="yr"> 2026</span></time></td></tr><tr><th scope="row">Vitamin C 500 mg<small>Chewable tablet</small></th><td><span class="st">In stock</span></td><td><time datetime="2026-12-27">27 Dec<span class="yr"> 2026</span></time></td></tr><tr><th scope="row">Calcium with vitamin D3<small>Tablet, supplement</small></th><td><span class="st out">Out of stock</span></td><td><time datetime="2026-12-24">24 Dec<span class="yr"> 2026</span></time></td></tr><tr><th scope="row">Amoxicillin 500 mg<small>Capsule, antibiotic. Prescription needed</small></th><td><span class="st">In stock</span></td><td><time datetime="2026-12-28">28 Dec<span class="yr"> 2026</span></time></td></tr><tr><th scope="row">Azithromycin 500 mg<small>Tablet, antibiotic. Prescription needed</small></th><td><span class="st out">Out of stock</span></td><td><time datetime="2026-12-23">23 Dec<span class="yr"> 2026</span></time></td></tr><tr><th scope="row">Metformin 500 mg<small>Tablet, diabetes. Prescription needed</small></th><td><span class="st">In stock</span></td><td><time datetime="2026-12-27">27 Dec<span class="yr"> 2026</span></time></td></tr><tr><th scope="row">Amlodipine 5 mg<small>Tablet, blood pressure. Prescription needed</small></th><td><span class="st">In stock</span></td><td><time datetime="2026-12-26">26 Dec<span class="yr"> 2026</span></time></td></tr><tr><th scope="row">Pantoprazole 40 mg<small>Tablet, acidity. Prescription needed</small></th><td><span class="st">In stock</span></td><td><time datetime="2026-12-28">28 Dec<span class="yr"> 2026</span></time></td></tr></tbody></table></div></div></section>
-<section class="gallery g" id="gallery" hidden><div class="shots"><h2>At a glance</h2><figure><img alt="Illustration: our counter"><figcaption>Our counter</figcaption></figure><figure><img alt="Illustration: medicines"><figcaption>Medicines</figcaption></figure><figure><img alt="Illustration: medical instruments"><figcaption>Medical instruments</figcaption></figure><figure><img alt="Illustration: diagnostic kits"><figcaption>Diagnostic kits</figcaption></figure><figure><img alt="Illustration: surgical supplies"><figcaption>Surgical supplies</figcaption></figure><div class="ask">Looking for something else?<a class="btn" href="#enquire">Ask us</a></div></div></section>
-<section class="scene g" id="enquire"><div class="card"><h2>Ask about a product</h2><p>Tell us what you need and we will confirm if it is available.</p>
-<form id="f"><label for="n">Your name<input id="n" required autocomplete="name"></label><label for="pr">Product or medicine<input id="pr" required></label><label for="q">Quantity<input id="q"></label><button class="btn main" type="submit">Prepare WhatsApp message</button></form>
-<div id="out" hidden><p style="margin-top:14px">Your message is ready. It is not sent until you press send in WhatsApp, and it is not a confirmed order.</p><a class="btn main" id="wa" target="_blank" rel="noopener">Open WhatsApp</a></div></div></section>
-<section class="scene g" id="contact"><div class="card"><h2>Visit the counter</h2><p>Krishna Nagar Chowk, near Ramlila Maidan, Mathura, Uttar Pradesh 281004. Call to confirm opening hours.</p><div class="tel">+91 89790 31425</div><div class="row"><button class="btn main" id="copy" type="button">Copy number</button><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Bansal+Medical+Store+Krishna+Nagar+Mathura">Get directions</a></div></div></section>
+
+<header class="site-header gutter" id="siteHeader">
+  <div class="header-inner">
+    <a class="brand" href="#top" aria-label="Bansal Medical Store home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6V3z"/>
+        </svg>
+      </span>
+      <span class="brand-text">
+        <span class="brand-en">Bansal Medical Store</span>
+        <span class="brand-hi" lang="hi">बंसल मेडिकल स्टोर</span>
+      </span>
+    </a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a class="nav-link hide-sm" href="#about">About</a>
+      <a class="nav-link hide-sm" href="#gallery">Gallery</a>
+      <a class="nav-link hide-sm" href="#contact">Contact</a>
+      <a class="btn main" href="#stock">Check stock</a>
+    </nav>
+  </div>
+</header>
+
+<nav class="scene-rail" aria-label="Tour sections">
+  <button class="rail-dot active" type="button" data-target="top" aria-label="Go to introduction"></button>
+  <button class="rail-dot" type="button" data-target="medicines" aria-label="Go to medicines"></button>
+  <button class="rail-dot" type="button" data-target="instruments" aria-label="Go to medical instruments"></button>
+  <button class="rail-dot" type="button" data-target="diagnostics" aria-label="Go to diagnostic kits"></button>
+  <button class="rail-dot" type="button" data-target="surgical" aria-label="Go to surgical supplies"></button>
+  <button class="rail-dot" type="button" data-target="enquire" aria-label="Go to WhatsApp enquiry"></button>
+  <button class="rail-dot" type="button" data-target="contact" aria-label="Go to contact"></button>
+</nav>
+
+<main id="main">
+  <!-- Scene 1: Hero -->
+  <section class="scene hero gutter" id="top" data-scene-idx="0">
+    <div class="scene-card">
+      <h1>Serving Mathura for over 50 years</h1>
+      <p>Medicines, instruments, diagnostic kits and surgical supplies at Krishna Nagar Chowk, retail and wholesale.</p>
+      <div class="row">
+        <a class="btn main" href="#enquire">Enquire on WhatsApp</a>
+        <a class="btn subtle" href="#medicines">Take the tour</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Scene 2: Medicines -->
+  <section class="scene gutter" id="medicines" data-scene-idx="1">
+    <div class="scene-card">
+      <h2>Medicines</h2>
+      <p>Prescription and everyday medicines. Bring your prescription and our pharmacist will check it before dispensing.</p>
+      <div class="row">
+        <a class="btn main" href="#stock">Browse sample list</a>
+        <a class="btn" href="#enquire" data-prefill="Prescription medicine enquiry">Ask about a medicine</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Scene 3: Medical Instruments -->
+  <section class="scene gutter" id="instruments" data-scene-idx="2">
+    <div class="scene-card">
+      <h2>Medical instruments</h2>
+      <p>Stethoscopes and dependable instruments for home care and clinic use.</p>
+      <a class="btn" href="#enquire" data-prefill="Medical instrument enquiry">Ask about an instrument</a>
+    </div>
+  </section>
+
+  <!-- Scene 4: Diagnostic Kits -->
+  <section class="scene gutter" id="diagnostics" data-scene-idx="3">
+    <div class="scene-card">
+      <h2>Diagnostic kits</h2>
+      <p>Testing and monitoring kits. Confirm current availability before visiting the counter.</p>
+      <a class="btn" href="#enquire" data-prefill="Diagnostic kit enquiry">Ask about a kit</a>
+    </div>
+  </section>
+
+  <!-- Scene 5: Surgical Supplies -->
+  <section class="scene gutter" id="surgical" data-scene-idx="4">
+    <div class="scene-card">
+      <h2>Surgical supplies</h2>
+      <p>Dressings and surgical items for patients, clinics and bulk buyers.</p>
+      <a class="btn" href="#enquire" data-prefill="Surgical supplies (bulk enquiry)" data-buyer="wholesale">Send a bulk enquiry</a>
+    </div>
+  </section>
+
+  <!-- Solid Band 1: Heritage About & Credentials -->
+  <section class="band white gutter" id="about">
+    <div class="wrap about-grid">
+      <div class="about-story">
+        <span class="eyebrow-brass">Retail &amp; Wholesale</span>
+        <h2>About the pharmacy</h2>
+        <p>Bansal Medical Store has served Mathura from Krishna Nagar Chowk, near Ramlila Maidan, for over 50 years. We supply medicines, medical instruments, diagnostic kits and surgical items for families, clinics and wholesale buyers.</p>
+        <p>Stock changes daily, so please call or send a WhatsApp enquiry before you travel.</p>
+        <ul class="tag-list" aria-label="Product categories">
+          <li class="tag">Medicines</li>
+          <li class="tag">Medical Instruments</li>
+          <li class="tag">Diagnostic Kits</li>
+          <li class="tag">Surgical Supplies</li>
+        </ul>
+        <div class="row">
+          <a class="btn main" href="#stock">Check stock</a>
+          <button class="btn" type="button" data-open-qr>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><path d="M14 14h3v3h-3zM20 14v.01M14 20h.01M18 18h3v3h-3z"/>
+            </svg>
+            Preview QR standee
+          </button>
+        </div>
+      </div>
+
+      <div class="cred-panel" aria-label="Pharmacy credentials">
+        <div class="cred-panel-title">
+          <h3>Pharmacy credentials</h3>
+          <span class="pill pending">Pending verification</span>
+        </div>
+        <div class="cred-grid">
+          <div class="cred-tile">
+            <div class="cred-label">Licence No.</div>
+            <div class="cred-value"><span class="cred-dot" aria-hidden="true"></span>Pending verification</div>
+            <div class="cred-sub">Drug licence number</div>
+          </div>
+          <div class="cred-tile">
+            <div class="cred-label">Licence Holder</div>
+            <div class="cred-value"><span class="cred-dot" aria-hidden="true"></span>Pending verification</div>
+            <div class="cred-sub">Proprietor / entity name</div>
+          </div>
+          <div class="cred-tile">
+            <div class="cred-label">Registered Pharmacist</div>
+            <div class="cred-value"><span class="cred-dot" aria-hidden="true"></span>Pending verification</div>
+            <div class="cred-sub">Pharmacist in charge</div>
+          </div>
+          <div class="cred-tile">
+            <div class="cred-label">UPPC Reg. No.</div>
+            <div class="cred-value"><span class="cred-dot" aria-hidden="true"></span>Pending verification</div>
+            <div class="cred-sub">Pharmacist registration</div>
+          </div>
+          <div class="cred-tile full">
+            <div class="cred-label">Opening Hours</div>
+            <div class="cred-value"><span class="cred-dot" aria-hidden="true"></span>Pending verification</div>
+            <div class="cred-sub">Call +91 89790 31425 to confirm daily timings before visiting.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Solid Band 2: Interactive Stock Checker -->
+  <section class="band mint gutter" id="stock">
+    <div class="wrap stock-wrap">
+      <div class="band-head">
+        <h2>Medicine stock</h2>
+        <p>Search and filter by availability or type. Select Enquire on any row to pre-fill your WhatsApp message.</p>
+      </div>
+
+      <div class="sample-note" role="note">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/>
+        </svg>
+        <div><strong>Sample preview list:</strong> These 12 entries are for design preview only and are not the store's actual live stock. Always confirm availability on WhatsApp or by phone.</div>
+      </div>
+
+      <div class="stock-controls">
+        <div class="search-box">
+          <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+          </svg>
+          <label for="find" class="sr-only">Search medicines</label>
+          <input id="find" type="search" placeholder="Search medicine or use..." autocomplete="off" aria-label="Search medicines">
+          <button class="search-clear" id="clearSearch" type="button" aria-label="Clear search" hidden>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+              <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+            </svg>
+          </button>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filter medicines">
+          <button class="filter-pill active" type="button" data-filter="all" aria-pressed="true">All <span class="cnt" data-cnt="all">12</span></button>
+          <button class="filter-pill" type="button" data-filter="in" aria-pressed="false">In stock <span class="cnt" data-cnt="in">10</span></button>
+          <button class="filter-pill" type="button" data-filter="out" aria-pressed="false">Out of stock <span class="cnt" data-cnt="out">2</span></button>
+          <button class="filter-pill" type="button" data-filter="rx" aria-pressed="false">Prescription <span class="cnt" data-cnt="rx">5</span></button>
+          <button class="filter-pill" type="button" data-filter="everyday" aria-pressed="false">Everyday <span class="cnt" data-cnt="everyday">7</span></button>
+        </div>
+      </div>
+
+      <div class="stock-meta">
+        <span id="resultCount" role="status" aria-live="polite">Showing 12 of 12 sample items</span>
+      </div>
+
+      <div class="tablewrap">
+        <table id="stockTable">
+          <thead>
+            <tr>
+              <th scope="col">Medicine</th>
+              <th scope="col">Availability</th>
+              <th scope="col">Last updated</th>
+              <th scope="col" class="col-action">Action</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr data-name="Paracetamol 500 mg" data-status="in" data-type="everyday">
+              <th scope="row">Paracetamol 500 mg<span class="med-sub">Tablet, fever and pain</span></th>
+              <td class="col-status"><span class="pill in">In stock</span></td>
+              <td class="col-date"><time class="med-date" datetime="2026-12-28">28 Dec 2026</time></td>
+              <td class="col-action"><button class="btn sm" type="button" data-enquire="Paracetamol 500 mg">Enquire</button></td>
+            </tr>
+            <tr data-name="Cetirizine 10 mg" data-status="in" data-type="everyday">
+              <th scope="row">Cetirizine 10 mg<span class="med-sub">Tablet, allergy</span></th>
+              <td class="col-status"><span class="pill in">In stock</span></td>
+              <td class="col-date"><time class="med-date" datetime="2026-12-28">28 Dec 2026</time></td>
+              <td class="col-action"><button class="btn sm" type="button" data-enquire="Cetirizine 10 mg">Enquire</button></td>
+            </tr>
+            <tr data-name="ORS sachet" data-status="in" data-type="everyday">
+              <th scope="row">ORS sachet<span class="med-sub">Oral rehydration salts</span></th>
+              <td class="col-status"><span class="pill in">In stock</span></td>
+              <td class="col-date"><time class="med-date" datetime="2026-12-27">27 Dec 2026</time></td>
+              <td class="col-action"><button class="btn sm" type="button" data-enquire="ORS sachet">Enquire</button></td>
+            </tr>
+            <tr data-name="Antacid gel" data-status="in" data-type="everyday">
+              <th scope="row">Antacid gel<span class="med-sub">Syrup, acidity</span></th>
+              <td class="col-status"><span class="pill in">In stock</span></td>
+              <td class="col-date"><time class="med-date" datetime="2026-12-28">28 Dec 2026</time></td>
+              <td class="col-action"><button class="btn sm" type="button" data-enquire="Antacid gel">Enquire</button></td>
+            </tr>
+            <tr data-name="Ibuprofen 400 mg" data-status="in" data-type="everyday">
+              <th scope="row">Ibuprofen 400 mg<span class="med-sub">Tablet, pain relief</span></th>
+              <td class="col-status"><span class="pill in">In stock</span></td>
+              <td class="col-date"><time class="med-date" datetime="2026-12-26">26 Dec 2026</time></td>
+              <td class="col-action"><button class="btn sm" type="button" data-enquire="Ibuprofen 400 mg">Enquire</button></td>
+            </tr>
+            <tr data-name="Vitamin C 500 mg" data-status="in" data-type="everyday">
+              <th scope="row">Vitamin C 500 mg<span class="med-sub">Chewable tablet</span></th>
+              <td class="col-status"><span class="pill in">In stock</span></td>
+              <td class="col-date"><time class="med-date" datetime="2026-12-27">27 Dec 2026</time></td>
+              <td class="col-action"><button class="btn sm" type="button" data-enquire="Vitamin C 500 mg">Enquire</button></td>
+            </tr>
+            <tr data-name="Calcium with vitamin D3" data-status="out" data-type="everyday">
+              <th scope="row">Calcium with vitamin D3<span class="med-sub">Tablet, supplement</span></th>
+              <td class="col-status"><span class="pill out">Out of stock</span></td>
+              <td class="col-date"><time class="med-date" datetime="2026-12-24">24 Dec 2026</time></td>
+              <td class="col-action"><button class="btn sm" type="button" data-enquire="Calcium with vitamin D3">Enquire</button></td>
+            </tr>
+            <tr data-name="Amoxicillin 500 mg" data-status="in" data-type="rx">
+              <th scope="row">Amoxicillin 500 mg<span class="med-sub">Capsule, antibiotic. Prescription needed <span class="pill rx">Rx</span></span></th>
+              <td class="col-status"><span class="pill in">In stock</span></td>
+              <td class="col-date"><time class="med-date" datetime="2026-12-28">28 Dec 2026</time></td>
+              <td class="col-action"><button class="btn sm" type="button" data-enquire="Amoxicillin 500 mg">Enquire</button></td>
+            </tr>
+            <tr data-name="Azithromycin 500 mg" data-status="out" data-type="rx">
+              <th scope="row">Azithromycin 500 mg<span class="med-sub">Tablet, antibiotic. Prescription needed <span class="pill rx">Rx</span></span></th>
+              <td class="col-status"><span class="pill out">Out of stock</span></td>
+              <td class="col-date"><time class="med-date" datetime="2026-12-23">23 Dec 2026</time></td>
+              <td class="col-action"><button class="btn sm" type="button" data-enquire="Azithromycin 500 mg">Enquire</button></td>
+            </tr>
+            <tr data-name="Metformin 500 mg" data-status="in" data-type="rx">
+              <th scope="row">Metformin 500 mg<span class="med-sub">Tablet, diabetes. Prescription needed <span class="pill rx">Rx</span></span></th>
+              <td class="col-status"><span class="pill in">In stock</span></td>
+              <td class="col-date"><time class="med-date" datetime="2026-12-27">27 Dec 2026</time></td>
+              <td class="col-action"><button class="btn sm" type="button" data-enquire="Metformin 500 mg">Enquire</button></td>
+            </tr>
+            <tr data-name="Amlodipine 5 mg" data-status="in" data-type="rx">
+              <th scope="row">Amlodipine 5 mg<span class="med-sub">Tablet, blood pressure. Prescription needed <span class="pill rx">Rx</span></span></th>
+              <td class="col-status"><span class="pill in">In stock</span></td>
+              <td class="col-date"><time class="med-date" datetime="2026-12-26">26 Dec 2026</time></td>
+              <td class="col-action"><button class="btn sm" type="button" data-enquire="Amlodipine 5 mg">Enquire</button></td>
+            </tr>
+            <tr data-name="Pantoprazole 40 mg" data-status="in" data-type="rx">
+              <th scope="row">Pantoprazole 40 mg<span class="med-sub">Tablet, acidity. Prescription needed <span class="pill rx">Rx</span></span></th>
+              <td class="col-status"><span class="pill in">In stock</span></td>
+              <td class="col-date"><time class="med-date" datetime="2026-12-28">28 Dec 2026</time></td>
+              <td class="col-action"><button class="btn sm" type="button" data-enquire="Pantoprazole 40 mg">Enquire</button></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <div class="empty-state" id="emptyState" hidden>
+          <h3>No matching item in this sample list</h3>
+          <p id="emptyText">This list is only a preview. Send us the medicine name on WhatsApp to confirm real availability at the counter.</p>
+          <div class="row" style="justify-content:center">
+            <a class="btn main" id="emptyWa" target="_blank" rel="noopener" href="https://wa.me/918979031425">Ask on WhatsApp</a>
+            <button class="btn" type="button" id="resetFilters">Reset filters</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Solid Band 3: At-a-Glance Gallery -->
+  <section class="band white gutter" id="gallery">
+    <div class="wrap">
+      <div class="band-head">
+        <h2>At a glance</h2>
+        <p>Illustrated views of our counter and core categories. Select any tile to inspect it closely.</p>
+      </div>
+      <div class="gallery-grid" id="galleryGrid">
+        <figure class="gallery-card">
+          <button class="gallery-trigger" type="button" data-gallery-idx="0" aria-label="View larger illustration: Our counter">
+            <div class="gallery-media">
+              <span class="gallery-placeholder">Rendering preview...</span>
+              <img alt="Illustration of Bansal Medical Store counter with Devanagari and Latin signboard">
+              <span class="gallery-zoom" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+              </span>
+            </div>
+          </button>
+          <figcaption class="gallery-cap"><strong>Our counter</strong><span>Krishna Nagar Chowk</span></figcaption>
+        </figure>
+        <figure class="gallery-card">
+          <button class="gallery-trigger" type="button" data-gallery-idx="1" aria-label="View larger illustration: Medicines">
+            <div class="gallery-media">
+              <span class="gallery-placeholder">Rendering preview...</span>
+              <img alt="Illustration of prescription and everyday medicines">
+              <span class="gallery-zoom" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+              </span>
+            </div>
+          </button>
+          <figcaption class="gallery-cap"><strong>Medicines</strong><span>Rx &amp; everyday</span></figcaption>
+        </figure>
+        <figure class="gallery-card">
+          <button class="gallery-trigger" type="button" data-gallery-idx="2" aria-label="View larger illustration: Medical instruments">
+            <div class="gallery-media">
+              <span class="gallery-placeholder">Rendering preview...</span>
+              <img alt="Illustration of medical instruments including a stethoscope">
+              <span class="gallery-zoom" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+              </span>
+            </div>
+          </button>
+          <figcaption class="gallery-cap"><strong>Medical instruments</strong><span>Home &amp; clinic</span></figcaption>
+        </figure>
+        <figure class="gallery-card">
+          <button class="gallery-trigger" type="button" data-gallery-idx="3" aria-label="View larger illustration: Diagnostic kits">
+            <div class="gallery-media">
+              <span class="gallery-placeholder">Rendering preview...</span>
+              <img alt="Illustration of diagnostic testing and monitoring kits">
+              <span class="gallery-zoom" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+              </span>
+            </div>
+          </button>
+          <figcaption class="gallery-cap"><strong>Diagnostic kits</strong><span>Testing &amp; monitoring</span></figcaption>
+        </figure>
+        <figure class="gallery-card">
+          <button class="gallery-trigger" type="button" data-gallery-idx="4" aria-label="View larger illustration: Surgical supplies">
+            <div class="gallery-media">
+              <span class="gallery-placeholder">Rendering preview...</span>
+              <img alt="Illustration of surgical supplies, dressings and first aid kit">
+              <span class="gallery-zoom" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+              </span>
+            </div>
+          </button>
+          <figcaption class="gallery-cap"><strong>Surgical supplies</strong><span>Retail &amp; bulk</span></figcaption>
+        </figure>
+        <div class="gallery-cta">
+          <h3>Looking for something else?</h3>
+          <p>Share the medicine name, strength or clinic list on WhatsApp and we will confirm availability.</p>
+          <a class="btn" href="#enquire">Ask us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Scene 6: Bilingual WhatsApp Enquiry Builder -->
+  <section class="scene gutter" id="enquire" data-scene-idx="5">
+    <div class="scene-card enquire-card">
+      <h2>Ask about a product</h2>
+      <p>Prepare your enquiry in English or Hinglish and send it directly to our counter on WhatsApp.</p>
+
+      <div class="enquire-grid">
+        <form id="enquiryForm" novalidate>
+          <div class="field">
+            <label id="buyerLabel">Order type</label>
+            <div class="segmented" role="group" aria-labelledby="buyerLabel">
+              <button class="seg-btn active" type="button" data-buyer-btn="personal" aria-pressed="true">Personal / Family</button>
+              <button class="seg-btn" type="button" data-buyer-btn="wholesale" aria-pressed="false">Clinic / Wholesale</button>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="enqName">Your name *</label>
+            <input id="enqName" name="name" type="text" required autocomplete="name" placeholder="e.g. Rajesh Sharma">
+            <div class="field-err" id="errName" role="alert" hidden>Please enter your name.</div>
+          </div>
+
+          <div class="field">
+            <label for="enqProduct">Product or medicine *</label>
+            <input id="enqProduct" name="product" type="text" required placeholder="e.g. Paracetamol 500 mg">
+            <div class="field-err" id="errProduct" role="alert" hidden>Please enter the medicine or product name.</div>
+          </div>
+
+          <div class="field">
+            <label for="enqQty">Quantity</label>
+            <input id="enqQty" name="qty" type="text" placeholder="e.g. 2 strips or 1 box">
+          </div>
+
+          <div class="field" style="margin-bottom:0">
+            <label for="enqNote">Notes (optional)</label>
+            <textarea id="enqNote" name="note" placeholder="Strength, brand preference, or pickup time"></textarea>
+          </div>
+        </form>
+
+        <div class="preview-box">
+          <div class="preview-head">
+            <span>Live message preview</span>
+            <div class="segmented" role="group" aria-label="Message language">
+              <button class="seg-btn active" type="button" data-lang-btn="en" aria-pressed="true">English</button>
+              <button class="seg-btn" type="button" data-lang-btn="hi" aria-pressed="false">Hinglish</button>
+            </div>
+          </div>
+          <pre class="preview-msg" id="waPreview"></pre>
+          <div class="row">
+            <a class="btn main" id="waSendBtn" href="https://wa.me/918979031425" target="_blank" rel="noopener">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+              </svg>
+              Open WhatsApp
+            </a>
+            <button class="btn" type="button" id="copyMsgBtn">Copy message</button>
+          </div>
+          <p class="preview-note">Your message is not sent until you press send inside WhatsApp, and preparing it does not confirm an order.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Scene 7: Contact -->
+  <section class="scene gutter" id="contact" data-scene-idx="6">
+    <div class="scene-card wide">
+      <h2>Visit the counter</h2>
+      <p>Krishna Nagar Chowk, near Ramlila Maidan, Mathura, Uttar Pradesh 281004.</p>
+      <a class="tel-display" href="tel:+918979031425">+91 89790 31425</a>
+      <div class="contact-meta">
+        <div><strong>Opening hours:</strong> Pending verification (call to confirm)</div>
+        <div><strong>Service:</strong> Retail and wholesale pharmacy</div>
+      </div>
+      <div class="row">
+        <a class="btn main" href="tel:+918979031425">Call now</a>
+        <a class="btn" href="https://wa.me/918979031425" target="_blank" rel="noopener">WhatsApp</a>
+        <button class="btn" id="copyPhoneBtn" type="button">Copy number</button>
+        <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Bansal+Medical+Store+Krishna+Nagar+Mathura">Get directions</a>
+        <button class="btn subtle" type="button" data-open-qr>Preview QR standee</button>
+      </div>
+    </div>
+  </section>
 </main>
-<footer class="g">Design preview. Drug licence and registered pharmacist details will be added after verification.</footer>
+
+<footer class="site-footer gutter">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">Bansal Medical Store</div>
+        <div class="footer-hi" lang="hi">बंसल मेडिकल स्टोर</div>
+        <p style="margin:0;max-width:36ch">Krishna Nagar Chowk, near Ramlila Maidan, Mathura, Uttar Pradesh 281004.</p>
+      </div>
+      <div>
+        <h3 style="font-size:14px;margin-bottom:10px">Quick links</h3>
+        <ul class="footer-links">
+          <li><a href="#about">About pharmacy</a></li>
+          <li><a href="#stock">Medicine stock (sample)</a></li>
+          <li><a href="#gallery">At a glance</a></li>
+          <li><a href="#enquire">WhatsApp enquiry</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 style="font-size:14px;margin-bottom:10px">Direct contact</h3>
+        <ul class="footer-links">
+          <li><a href="tel:+918979031425">+91 89790 31425</a></li>
+          <li><a href="https://wa.me/918979031425" target="_blank" rel="noopener">WhatsApp counter</a></li>
+          <li><a href="https://www.google.com/maps/search/?api=1&query=Bansal+Medical+Store+Krishna+Nagar+Mathura" target="_blank" rel="noopener">Google Maps directions</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>Design preview. Drug licence, pharmacist credentials and opening hours are pending verification.</span>
+      <span>Sample stock table is for preview only.</span>
+    </div>
+  </div>
+</footer>
+
+<!-- Mobile Sticky Bottom Bar (< 768px) -->
+<nav class="mobile-bar" aria-label="Quick actions">
+  <a href="tel:+918979031425">
+    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+    Call
+  </a>
+  <a href="#stock">
+    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+    Stock
+  </a>
+  <a class="primary" href="https://wa.me/918979031425" target="_blank" rel="noopener">
+    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+    WhatsApp
+  </a>
+</nav>
+
+<!-- Accessible Lightbox Modal -->
+<div class="modal" id="lightboxModal" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle" aria-hidden="true">
+  <div class="modal-dialog lightbox-dialog">
+    <button class="modal-close" type="button" id="lightboxClose" aria-label="Close gallery preview">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+    <div class="lightbox-img-wrap">
+      <img id="lightboxImg" alt="">
+    </div>
+    <div class="lightbox-bar">
+      <div>
+        <h3 id="lightboxTitle" style="font-size:18px">Our counter</h3>
+        <div id="lightboxSub" style="font-size:13px;color:var(--muted)">Krishna Nagar Chowk</div>
+      </div>
+      <div class="row">
+        <button class="btn sm" type="button" id="lightboxPrev" aria-label="Previous image">Previous</button>
+        <button class="btn sm main" type="button" id="lightboxNext" aria-label="Next image">Next</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Printable QR Counter Standee Modal -->
+<div class="modal" id="qrModal" role="dialog" aria-modal="true" aria-labelledby="qrTitle" aria-hidden="true">
+  <div class="modal-dialog standee-dialog">
+    <button class="modal-close" type="button" id="qrClose" aria-label="Close QR standee preview">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+    <h3 id="qrTitle" style="margin-bottom:14px;padding-right:42px">Counter QR standee preview</h3>
+    <div class="standee-card">
+      <div class="standee-top">
+        <div class="standee-hi" lang="hi">बंसल मेडिकल स्टोर</div>
+        <div class="standee-en">Bansal Medical Store</div>
+      </div>
+      <div class="standee-body">
+        <div class="qr-frame" id="qrFrame">
+          <img id="qrImg" src="https://api.qrserver.com/v1/create-qr-code/?size=220x220&amp;margin=6&amp;color=0f3326&amp;bgcolor=ffffff&amp;data=https%3A%2F%2Fwa.me%2F918979031425" alt="WhatsApp enquiry QR code for Bansal Medical Store" width="176" height="176">
+          <div class="qr-fallback">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><path d="M14 14h3v3h-3zM18 18h3v3h-3z"/>
+            </svg>
+            <span>QR preview unavailable offline</span>
+            <span>wa.me/918979031425</span>
+          </div>
+        </div>
+        <p class="standee-addr">Krishna Nagar Chowk, near Ramlila Maidan, Mathura, Uttar Pradesh 281004</p>
+        <div class="standee-phone">+91 89790 31425</div>
+      </div>
+    </div>
+    <p class="standee-note">Please verify any required licence display details and signage specifications with the District Drug Inspector before printing for counter use.</p>
+    <div class="row standee-actions">
+      <button class="btn main" type="button" id="printQrBtn">Print card</button>
+      <a class="btn" href="https://wa.me/918979031425" target="_blank" rel="noopener">Test WhatsApp link</a>
+    </div>
+  </div>
+</div>
+
+<!-- Sonner-style Accessible Toast -->
+<div class="toast-wrap" aria-live="polite" aria-atomic="true">
+  <div class="toast" id="toast" role="status">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="20 6 9 17 4 12"/>
+    </svg>
+    <span id="toastText">Copied</span>
+  </div>
+</div>
+
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script>
-const $=id=>document.getElementById(id);
-$('f').addEventListener('submit',e=>{e.preventDefault();const t=`Hello Bansal Medical Store, I would like to enquire about availability.\nName: ${$('n').value}\nProduct: ${$('pr').value}\nQuantity: ${$('q').value||'-'}`;$('wa').href='https://wa.me/918979031425?text='+encodeURIComponent(t);$('out').hidden=false});
-$('find').addEventListener('input',e=>{const q=e.target.value.trim().toLowerCase();let n=0;document.querySelectorAll('.stock tbody tr').forEach(r=>{r.hidden=!r.cells[0].textContent.toLowerCase().includes(q);if(!r.hidden)n++});$('none').hidden=n>0});
-$('f').addEventListener('input',()=>$('out').hidden=true);
-$('copy').onclick=()=>{const fail=()=>{getSelection().selectAllChildren(document.querySelector('.tel'));$('copy').textContent='Number selected'};navigator.clipboard?navigator.clipboard.writeText('+918979031425').then(()=>$('copy').textContent='Copied',fail):fail()};
+(function() {
+  const $ = id => document.getElementById(id);
+  const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+  const WA_BASE = 'https://wa.me/918979031425';
+  const PHONE = '+91 89790 31425';
+  const PHONE_RAW = '+918979031425';
 
-(function(){
-if(!window.THREE)return;
-let R;try{R=new THREE.WebGLRenderer({canvas:$('stage'),antialias:true})}catch(e){$('stage').hidden=true;return}
-const T=THREE,still=matchMedia('(prefers-reduced-motion: reduce)');
-R.setPixelRatio(Math.min(devicePixelRatio,1.75));R.outputEncoding=T.sRGBEncoding;R.shadowMap.enabled=true;R.shadowMap.type=T.PCFSoftShadowMap;
-const S=new T.Scene();S.background=new T.Color(0xffffff);S.fog=new T.Fog(0xffffff,16,30);
-const cam=new T.PerspectiveCamera(34,1,.1,80);
-S.add(new T.HemisphereLight(0xffffff,0xd9e8df,.5));
-/* studio reflections, generated in code */
-const es=new T.Scene();es.background=new T.Color(0x8d9691);
-[[0xfff6e6,2.2,[0,8,4],[10,1,4]],[0xffffff,1.2,[-9,2,3],[1,6,5]],[0xe8fff3,1,[9,1,-2],[1,7,5]],[0xffe2b0,1,[0,0,10],[5,2,1]]].forEach(([c,i,p,d])=>{const o=new T.Mesh(new T.BoxGeometry(...d),new T.MeshBasicMaterial({color:new T.Color(c).multiplyScalar(i)}));o.position.set(...p);es.add(o)});
-const pm=new T.PMREMGenerator(R);S.environment=pm.fromScene(es,.03).texture;pm.dispose();
-const dot=document.createElement('canvas');dot.width=dot.height=128;{const c=dot.getContext('2d'),gr=c.createRadialGradient(64,64,0,64,64,64);gr.addColorStop(0,'rgba(255,255,255,1)');gr.addColorStop(.35,'rgba(255,255,255,.35)');gr.addColorStop(1,'rgba(255,255,255,0)');c.fillStyle=gr;c.fillRect(0,0,128,128)}
-const dotTex=new T.CanvasTexture(dot);
-function glowAt(p,x,y,z,size,color,op){const o=new T.Sprite(new T.SpriteMaterial({map:dotTex,color,opacity:op,transparent:true,depthWrite:false,fog:false}));o.position.set(x,y,z);o.scale.set(size,size,1);p.add(o);return o}
-const cursor=new T.PointLight(0xffe2ae,.15,9);S.add(cursor);
-const sun=new T.DirectionalLight(0xfff6e8,.45);sun.position.set(4,8,7);S.add(sun);S.add(sun.target);
-sun.castShadow=true;sun.shadow.mapSize.set(1024,1024);Object.assign(sun.shadow.camera,{left:-7,right:7,top:7,bottom:-7});
-const mat=(c,r=.5,m=0,x={})=>new T.MeshStandardMaterial(Object.assign({color:new T.Color(c).convertSRGBToLinear(),roughness:r,metalness:m,envMapIntensity:m>.5?1.1:.45},x));
-const white=mat('#f2f5f1',.35),green=mat('#17714b',.45),deep=mat('#0f3d2e',.6),brass=mat('#e4b866',.28,.75),wood=mat('#6b4428',.65),steel=mat('#cfd8dc',.22,.85),dark=mat('#12233a',.4),amber=new T.MeshPhysicalMaterial({color:new T.Color('#c9741c').convertSRGBToLinear(),roughness:.06,metalness:.15,clearcoat:1,clearcoatRoughness:.05,transparent:true,opacity:.82,envMapIntensity:1.8}),red=mat('#c4483d',.4),blue=mat('#2f6fb0',.4);
-function mesh(g,m,p,x=0,y=0,z=0){const o=new T.Mesh(g,m);o.position.set(x,y,z);o.castShadow=o.receiveShadow=true;p.add(o);return o}
-const box=(w,h,d,m,p,x,y,z)=>mesh(new T.BoxGeometry(w,h,d),m,p,x,y,z);
-const cyl=(a,b,h,m,p,x,y,z)=>mesh(new T.CylinderGeometry(a,b,h,48),m,p,x,y,z);
-const tube=(pts,r,m,p)=>mesh(new T.TubeGeometry(new T.CatmullRomCurve3(pts.map(a=>new T.Vector3(...a))),90,r,14),m,p);
-const floor=mesh(new T.PlaneGeometry(200,60),new T.ShadowMaterial({opacity:.09}),S,30,-2,0);floor.rotation.x=-Math.PI/2;floor.castShadow=false;
-const spin=[],floaters=[];
-function capsule(p,x,y,z,a,b,s=1){const g=new T.Group();g.position.set(x,y,z);g.scale.setScalar(s);p.add(g);
- [[1,a],[-1,b]].forEach(([d,m])=>{cyl(.17,.17,.34,m,g,0,d*.17,0);mesh(new T.SphereGeometry(.17,32,20),m,g,0,d*.34,0)});
- g.rotation.set(Math.random()*3,0,Math.random()*3);floaters.push({g,y,o:Math.random()*6});return g}
+  /* Toast helper */
+  let toastTimer = null;
+  function showToast(msg) {
+    const t = $('toast');
+    $('toastText').textContent = msg;
+    t.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => t.classList.remove('show'), 2600);
+  }
 
-/* shopfront */
-const shop=new T.Group();S.add(shop);
-box(5.4,4.3,.3,mat('#e3f2e9',.8),shop,0,.15,-1.2);
-[-2.75,2.75].forEach(x=>box(.22,4.5,.5,brass,shop,x,.25,-.9));
-const cols=['#f2f5f1','#7fbf9f','#e4b866','#c4483d','#2f6fb0'].map(c=>mat(c,.5));
-[-.45,.35,1.15].forEach((y,r)=>{box(5,.09,.6,wood,shop,0,y,-.8);for(let x=-2.3,i=r;x<2.3;i++){const w=.24+(i*7%5)*.05,h=.34+(i*3%4)*.08;box(w,h,.3,cols[i*2%5],shop,x+w/2,y+.05+h/2,-.8);x+=w+.09}});
-box(5,1.25,.9,white,shop,0,-1.37,.35);box(5.2,.14,1.1,wood,shop,0,-.68,.35);box(5,.12,.02,green,shop,0,-1.15,.81);
-const sc=document.createElement('canvas');sc.width=1024;sc.height=256;const tex=new T.CanvasTexture(sc);tex.encoding=T.sRGBEncoding;tex.anisotropy=8;
-function sign(){const c=sc.getContext('2d');c.fillStyle='#f6f3e8';c.fillRect(0,0,1024,256);c.strokeStyle='#0f3d2e';c.lineWidth=12;c.strokeRect(20,20,984,216);c.fillStyle='#0f3d2e';c.textAlign='center';c.font="700 98px 'Anek Devanagari',sans-serif";c.fillText('बंसल मेडिकल स्टोर',512,135);c.font="700 44px 'Anek Latin',sans-serif";c.fillText('BANSAL MEDICAL STORE',512,204);tex.needsUpdate=true}
-sign();if(document.fonts)Promise.all([document.fonts.load("700 90px 'Anek Devanagari'",'बंसल'),document.fonts.load("700 44px 'Anek Latin'")]).then(sign,()=>{});
-box(5.6,1.45,.25,brass,shop,0,2.3,-.55);
-const face=new T.Mesh(new T.PlaneGeometry(5.4,1.3),new T.MeshBasicMaterial({map:tex,toneMapped:false}));face.position.set(0,2.3,-.415);shop.add(face);
-const cross=new T.Group();cross.position.set(2.05,.0,.5);shop.add(cross);const glow=mat('#35d68c',.4,0,{emissive:new T.Color('#0c8a4e')});
-box(.6,.2,.16,glow,cross);box(.2,.6,.16,glow,cross);spin.push(cross);cyl(.04,.04,.35,brass,shop,2.05,-.45,.5);
-cyl(.22,.26,.5,amber,shop,-1.8,-.36,.45);cyl(.14,.14,.14,white,shop,-1.8,-.04,.45);
-const lamp=new T.PointLight(0xffd59a,.9,9);lamp.position.set(0,1.4,1.2);shop.add(lamp);
+  /* Copy helper with fallback */
+  function copyText(text, successMsg, failMsg) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(
+        () => showToast(successMsg),
+        () => fallbackCopy(text, successMsg, failMsg)
+      );
+    } else {
+      fallbackCopy(text, successMsg, failMsg);
+    }
+  }
+  function fallbackCopy(text, successMsg, failMsg) {
+    const ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly', '');
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try {
+      document.execCommand('copy');
+      showToast(successMsg);
+    } catch (e) {
+      showToast(failMsg || 'Could not copy automatically');
+    }
+    ta.remove();
+  }
 
-/* marigold toran and festive bulbs */
-const bud=new T.IcosahedronGeometry(.085,1),dummy=new T.Object3D();
-['#ff8a00','#ffc21a'].forEach((c,n)=>{const pts=[];for(let k=0;k<4;k++)for(let j=0;j<=12;j++){if((j>>1)%2!==n)continue;const u=j/12;pts.push([-2.6+(k+u)*1.3,1.6-Math.sin(u*Math.PI)*.28,-.28])}
- for(const x of[-2.6,0,2.6])for(let j=1;j<7;j++)if(j%2===n)pts.push([x,1.6-j*.13,-.25]);
- const im=new T.InstancedMesh(bud,mat(c,.8),pts.length);pts.forEach((v,i)=>{dummy.position.set(...v);dummy.rotation.set(i,i*2,0);dummy.updateMatrix();im.setMatrixAt(i,dummy.matrix)});im.castShadow=true;shop.add(im)});
-const bulbs=[];for(let i=0;i<13;i++){const x=-2.7+i*.45,y=3.17+(i%2)*.04;mesh(new T.SphereGeometry(.045,12,8),new T.MeshBasicMaterial({color:0xffdc8a}),shop,x,y,-.4).castShadow=false;bulbs.push(glowAt(shop,x,y,-.35,.45,0xffb84d,.7))}
+  /* Contact phone copy */
+  $('copyPhoneBtn').addEventListener('click', () => {
+    copyText(PHONE_RAW, 'Phone number copied: ' + PHONE, 'Select the phone number to copy');
+  });
 
-function label(p,r,h,y,x,z){const c=document.createElement('canvas');c.width=1024;c.height=256;const g=c.getContext('2d');g.fillStyle='#fbf8ee';g.fillRect(0,0,1024,256);g.fillStyle='#0f3d2e';g.textAlign='center';
- for(const u of[512]){g.font="800 92px 'Anek Latin',sans-serif";g.fillText('BANSAL',u,112);g.font="600 40px 'Anek Latin',sans-serif";g.fillText('Medical Store, Mathura',u,176)}g.fillRect(312,206,400,10);
- const t=new T.CanvasTexture(c);t.encoding=T.sRGBEncoding;t.anisotropy=8;const o=new T.Mesh(new T.CylinderGeometry(r,r,h,48,1,true,-Math.PI*.6,Math.PI*1.2),new T.MeshStandardMaterial({map:t,roughness:.5}));o.position.set(x,y,z);p.add(o)}
+  /* Interactive Stock Checker */
+  const stockRows = [...document.querySelectorAll('#stockTable tbody tr')];
+  const findInput = $('find');
+  const clearSearchBtn = $('clearSearch');
+  const filterBtns = [...document.querySelectorAll('.filter-pill')];
+  const resultCount = $('resultCount');
+  const emptyState = $('emptyState');
+  const emptyText = $('emptyText');
+  const emptyWa = $('emptyWa');
+  const stockTable = $('stockTable');
+  let activeFilter = 'all';
 
-/* product stations */
-function station(i){const g=new T.Group();g.position.x=i*12;S.add(g);cyl(1.8,1.95,.6,white,g,0,-1.7,0);cyl(1.82,1.82,.07,green,g,0,-1.37,0);
- const item=new T.Group();g.add(item);spin.push(item);const halo=mesh(new T.TorusGeometry(2.5,.025,8,120),green,g,0,.2,-1.4);halo.castShadow=false;glowAt(g,0,.3,-1.8,7,0xbfe8d2,.55);
- [2.6,3.5].forEach(r=>{const o=mesh(new T.TorusGeometry(r,.012,6,140),green,g,0,-1.98,0);o.rotation.x=Math.PI/2;o.castShadow=false});return[g,item]}
+  function updateCounts() {
+    const counts = {
+      all: stockRows.length,
+      in: stockRows.filter(r => r.dataset.status === 'in').length,
+      out: stockRows.filter(r => r.dataset.status === 'out').length,
+      rx: stockRows.filter(r => r.dataset.type === 'rx').length,
+      everyday: stockRows.filter(r => r.dataset.type === 'everyday').length
+    };
+    Object.keys(counts).forEach(k => {
+      const el = document.querySelector(`[data-cnt="${k}"]`);
+      if (el) el.textContent = counts[k];
+    });
+  }
 
-let [g,it]=station(1);
-[[-.55,1.7,.55],[.65,1.25,.42]].forEach(([x,h,r],i)=>{cyl(r,r,h,i?white:amber,it,x,-1.33+h/2,i?.3:-.2);cyl(r*.7,r*.7,.24,i?green:white,it,x,-1.21+h,i?.3:-.2);label(it,r+.012,h*.42,-1.33+h*.45,x,i?.3:-.2)});
-capsule(g,-1.6,.9,.4,red,white);capsule(g,1.5,1.3,0,green,white);capsule(g,.5,1.8,-.4,brass,white,.8);capsule(g,1.7,-.2,.8,blue,white,.8);capsule(g,-1.3,-.3,1.1,brass,green,.7);
+  function applyStockFilters() {
+    const q = findInput.value.trim().toLowerCase();
+    clearSearchBtn.hidden = !q;
+    let shown = 0;
 
-[g,it]=station(2);
-tube([[-.6,1.6,0],[-.75,.9,0],[-.3,.3,0],[0,0,0]],.055,steel,it);tube([[.6,1.6,0],[.75,.9,0],[.3,.3,0],[0,0,0]],.055,steel,it);
-tube([[0,0,0],[-.1,-.6,.1],[.35,-1,.2],[1,-.7,.2],[1.05,0,.2]],.095,dark,it);
-[-.6,.6].forEach(x=>mesh(new T.SphereGeometry(.11,24,16),dark,it,x,1.63,0));
-const head=cyl(.42,.42,.18,steel,it,1.05,.22,.2);head.rotation.x=Math.PI/2;cyl(.3,.3,.2,white,head,0,0,0);
+    stockRows.forEach(r => {
+      const matchesFilter =
+        activeFilter === 'all' ||
+        (activeFilter === 'in' && r.dataset.status === 'in') ||
+        (activeFilter === 'out' && r.dataset.status === 'out') ||
+        (activeFilter === 'rx' && r.dataset.type === 'rx') ||
+        (activeFilter === 'everyday' && r.dataset.type === 'everyday');
 
-[g,it]=station(3);
-box(1.35,2.1,.34,white,it,-.2,-.2,0);box(1.05,.85,.06,dark,it,-.2,.18,.18);
-const lcd=mat('#7ee8b5',.3,0,{emissive:new T.Color('#1b7d55')});[[-.45,.2],[-.3,.3],[-.15,.05],[0,.38],[.15,.2]].forEach(([x,y],i,a)=>{if(i)tube([[a[i-1][0],a[i-1][1],.23],[x,y,.23]],.022,lcd,it)});
-const btn=cyl(.2,.2,.1,green,it,-.2,-.72,.19);btn.rotation.x=Math.PI/2;
-[.9,1.25].forEach((x,i)=>{cyl(.14,.14,1.5,i?blue:white,it,x,-.5,.1);cyl(.155,.155,.3,i?white:red,it,x,.38,.1)});
+      const matchesText = !q || r.cells[0].textContent.toLowerCase().includes(q);
+      const visible = matchesFilter && matchesText;
+      r.hidden = !visible;
+      if (visible) shown++;
+    });
 
-[g,it]=station(4);
-box(2,1.2,.9,white,it,0,-.75,-.2);box(.55,.16,.03,green,it,0,-.7,.27);box(.16,.55,.03,green,it,0,-.7,.27);tube([[-.4,-.15,-.2],[-.3,.2,-.2],[.3,.2,-.2],[.4,-.15,-.2]],.06,steel,it);
-const roll=cyl(.45,.45,.55,mat('#efe9dc',.95),it,1.15,-.9,.75);roll.rotation.z=Math.PI/2;cyl(.17,.17,.57,wood,roll,0,0,0);
-const tape=mesh(new T.TorusGeometry(.36,.13,18,48),white,it,-1.15,-.85,.75);
-capsule(g,-1.4,1,0,white,blue,.6);capsule(g,1.3,1.2,.2,white,green,.6);
+    resultCount.textContent = `Showing ${shown} of ${stockRows.length} sample items`;
+    const isEmpty = shown === 0;
+    stockTable.hidden = isEmpty;
+    emptyState.hidden = !isEmpty;
 
-/* drifting light motes */
-const N=innerWidth<860?220:500,pos=new Float32Array(N*3);for(let i=0;i<N;i++)pos.set([Math.random()*58-5,Math.random()*7-2,Math.random()*7-3],i*3);
-const dg=new T.BufferGeometry();dg.setAttribute('position',new T.BufferAttribute(pos,3));
-const motes=new T.Points(dg,new T.PointsMaterial({map:dotTex,color:0xe7a93f,size:.08,transparent:true,opacity:.55,depthWrite:false}));S.add(motes);
-let t0=0;
-function stills(){const g=$('gallery'),imgs=g.querySelectorAll('img');R.setSize(720,540,false);cam.clearViewOffset();cam.aspect=4/3;cam.updateProjectionMatrix();
- imgs.forEach((im,i)=>{const x=i*12,d=i?9:11;cam.position.set(x,1.1,d);cam.lookAt(x,i?-.1:.35,0);S.fog.near=d+4;S.fog.far=d+18;sun.position.set(x+4,8,7);sun.target.position.set(x,0,0);sun.target.updateMatrixWorld();R.render(S,cam);im.src=R.domElement.toDataURL('image/jpeg',.9)});
- g.hidden=false;size()}
+    if (isEmpty) {
+      const rawQ = findInput.value.trim();
+      if (rawQ) {
+        emptyText.textContent = `"${rawQ}" is not in this sample list. Ask us on WhatsApp to confirm real availability.`;
+        emptyWa.textContent = `Ask on WhatsApp about "${rawQ}"`;
+        emptyWa.href = `${WA_BASE}?text=${encodeURIComponent(`Hello Bansal Medical Store, is "${rawQ}" available?`)}`;
+      } else {
+        emptyText.textContent = 'No sample items match the selected filter. Reset filters or ask us directly on WhatsApp.';
+        emptyWa.textContent = 'Ask on WhatsApp';
+        emptyWa.href = WA_BASE;
+      }
+    }
+  }
 
-/* scroll drives the camera */
-const scenes=[...document.querySelectorAll('.scene')];
-const stops=[0,1,2,3,4,2.5,0];
-let last=0,w=0,h=0,cur=0,px=0,py=0,mx=0;
-function size(){w=innerWidth;h=innerHeight;R.setSize(w,h,false);cam.aspect=w/h;
- if(w>=860)cam.setViewOffset(w,h,-w*.2,0,w,h);else cam.setViewOffset(w,h,0,h*.15,w,h);cam.updateProjectionMatrix()}
-addEventListener('resize',size);size();
-addEventListener('pointermove',e=>{px=e.clientX/innerWidth-.5;py=e.clientY/innerHeight-.5});
-function target(){const c=scrollY+h/2;let i=0;const mid=s=>s.offsetTop+s.offsetHeight/2;while(i<scenes.length-1&&c>mid(scenes[i+1]))i++;
- if(i>=scenes.length-1)return i;let k=Math.min(1,Math.max(0,(c-mid(scenes[i]))/(mid(scenes[i+1])-mid(scenes[i]))));return i+k*k*(3-2*k)}
-function frame(t){t*=.001;const q=still.matches;const want=target();const dt=Math.min(.5,t-(last||t));last=t;cur+=(want-cur)*(q?1:1-Math.exp(-dt*5));
- const i=Math.min(Math.floor(cur),stops.length-2),k=cur-i,x=(stops[i]+(stops[i+1]-stops[i])*k)*12;
- const shopness=Math.max(0,1-Math.abs(x)/12);
- const fit=Math.max(1,(w>=860?1.15:.72)/(w/h));
- const dist=(9.5+shopness*4)*Math.min(fit,1.9)*(w<860?1+.22*shopness:1);
- mx+=((q?0:px)-mx)*.05;
- t0=t0||t;const intro=q?1:Math.min(1,(t-t0)/2.6),e=1-Math.pow(1-intro,3);
- cam.position.set(x+mx*2.4+(1-e)*3,1.1-(q?0:py)*1.2+(1-e)*1.6,dist+(1-e)*7);
- cursor.position.set(x+(q?0:px)*7,1-(q?0:py)*4,2.6);
- $('bar').style.transform=`scaleX(${Math.min(1,scrollY/Math.max(1,document.documentElement.scrollHeight-h))})`;
- if(!q){motes.position.y=Math.sin(t*.25)*.3;motes.position.x=Math.sin(t*.1)*.6;bulbs.forEach((b,i)=>b.material.opacity=.55+.25*Math.sin(t*2+i*1.7))}cam.lookAt(x,.25,0);
- S.fog.near=dist+4;S.fog.far=dist+18;
- sun.position.set(x+4,8,7);sun.target.position.set(x,0,0);
- if(!q){spin.forEach(o=>o===cross?o.rotation.y=t*1.2:o.rotation.y=Math.sin(t*.5+o.parent.position.x)*.45);
-  floaters.forEach(f=>{f.g.position.y=f.y+Math.sin(t+f.o)*.12;f.g.rotation.x+=.004})}
- R.render(S,cam);requestAnimationFrame(frame)}
-(document.fonts?document.fonts.ready:Promise.resolve()).then(()=>setTimeout(()=>{sign();stills()},300));
-requestAnimationFrame(frame);
+  findInput.addEventListener('input', applyStockFilters);
+  clearSearchBtn.addEventListener('click', () => {
+    findInput.value = '';
+    applyStockFilters();
+    findInput.focus();
+  });
+  filterBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      activeFilter = btn.dataset.filter;
+      filterBtns.forEach(b => {
+        const active = b === btn;
+        b.classList.toggle('active', active);
+        b.setAttribute('aria-pressed', String(active));
+      });
+      applyStockFilters();
+    });
+  });
+  $('resetFilters').addEventListener('click', () => {
+    findInput.value = '';
+    activeFilter = 'all';
+    filterBtns.forEach(b => {
+      const active = b.dataset.filter === 'all';
+      b.classList.toggle('active', active);
+      b.setAttribute('aria-pressed', String(active));
+    });
+    applyStockFilters();
+  });
+  updateCounts();
+
+  /* Bilingual WhatsApp Enquiry Builder */
+  let buyerType = 'personal';
+  let msgLang = 'en';
+  const enqName = $('enqName');
+  const enqProduct = $('enqProduct');
+  const enqQty = $('enqQty');
+  const enqNote = $('enqNote');
+  const waPreview = $('waPreview');
+  const waSendBtn = $('waSendBtn');
+  const errName = $('errName');
+  const errProduct = $('errProduct');
+
+  function buildMessage() {
+    const name = enqName.value.trim() || '[Your name]';
+    const prod = enqProduct.value.trim() || '[Product or medicine]';
+    const qty = enqQty.value.trim() || (msgLang === 'hi' ? 'Batayenge' : 'Not specified');
+    const note = enqNote.value.trim();
+
+    if (msgLang === 'hi') {
+      const kind = buyerType === 'wholesale' ? 'Clinic / Wholesale requirement' : 'Personal / Family ke liye';
+      let t = `Namaste Bansal Medical Store, mujhe availability confirm karni thi.\n`;
+      t += `Type: ${kind}\n`;
+      t += `Naam: ${name}\n`;
+      t += `Product: ${prod}\n`;
+      t += `Quantity: ${qty}`;
+      if (note) t += `\nNote: ${note}`;
+      t += `\nKripya bata dein ki yeh available hai ya nahi. Dhanyawad!`;
+      return t;
+    }
+
+    const kind = buyerType === 'wholesale' ? 'Clinic / Wholesale' : 'Personal / Family';
+    let t = `Hello Bansal Medical Store, I would like to enquire about availability.\n`;
+    t += `Order type: ${kind}\n`;
+    t += `Name: ${name}\n`;
+    t += `Product: ${prod}\n`;
+    t += `Quantity: ${qty}`;
+    if (note) t += `\nNotes: ${note}`;
+    t += `\nPlease confirm if this is currently available. Thank you.`;
+    return t;
+  }
+
+  function refreshEnquiry() {
+    const msg = buildMessage();
+    waPreview.textContent = msg;
+    waSendBtn.href = `${WA_BASE}?text=${encodeURIComponent(msg)}`;
+  }
+
+  function validateEnquiry(showErrors) {
+    const okName = enqName.value.trim().length > 0;
+    const okProd = enqProduct.value.trim().length > 0;
+    if (showErrors) {
+      errName.hidden = okName;
+      enqName.setAttribute('aria-invalid', String(!okName));
+      errProduct.hidden = okProd;
+      enqProduct.setAttribute('aria-invalid', String(!okProd));
+    } else {
+      if (okName) { errName.hidden = true; enqName.setAttribute('aria-invalid', 'false'); }
+      if (okProd) { errProduct.hidden = true; enqProduct.setAttribute('aria-invalid', 'false'); }
+    }
+    return okName && okProd;
+  }
+
+  [enqName, enqProduct, enqQty, enqNote].forEach(el => {
+    el.addEventListener('input', () => {
+      validateEnquiry(false);
+      refreshEnquiry();
+    });
+  });
+
+  document.querySelectorAll('[data-buyer-btn]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      buyerType = btn.dataset.buyerBtn;
+      document.querySelectorAll('[data-buyer-btn]').forEach(b => {
+        const active = b === btn;
+        b.classList.toggle('active', active);
+        b.setAttribute('aria-pressed', String(active));
+      });
+      refreshEnquiry();
+    });
+  });
+
+  document.querySelectorAll('[data-lang-btn]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      msgLang = btn.dataset.langBtn;
+      document.querySelectorAll('[data-lang-btn]').forEach(b => {
+        const active = b === btn;
+        b.classList.toggle('active', active);
+        b.setAttribute('aria-pressed', String(active));
+      });
+      refreshEnquiry();
+    });
+  });
+
+  $('enquiryForm').addEventListener('submit', e => {
+    e.preventDefault();
+    waSendBtn.click();
+  });
+
+  waSendBtn.addEventListener('click', e => {
+    if (!validateEnquiry(true)) {
+      e.preventDefault();
+      if (!enqName.value.trim()) enqName.focus();
+      else enqProduct.focus();
+      showToast('Please fill in your name and product');
+      return;
+    }
+    refreshEnquiry();
+  });
+
+  $('copyMsgBtn').addEventListener('click', () => {
+    copyText(buildMessage(), 'Enquiry message copied', 'Could not copy message');
+  });
+
+  function prefillEnquiry(productName, buyer) {
+    enqProduct.value = productName;
+    if (buyer) {
+      buyerType = buyer;
+      document.querySelectorAll('[data-buyer-btn]').forEach(b => {
+        const active = b.dataset.buyerBtn === buyer;
+        b.classList.toggle('active', active);
+        b.setAttribute('aria-pressed', String(active));
+      });
+    }
+    validateEnquiry(false);
+    refreshEnquiry();
+    $('enquire').scrollIntoView({ behavior: reducedMotion.matches ? 'auto' : 'smooth', block: 'start' });
+    setTimeout(() => {
+      if (!enqName.value.trim()) enqName.focus({ preventScroll: true });
+      else enqQty.focus({ preventScroll: true });
+    }, 320);
+    showToast(`Added "${productName}" to enquiry`);
+  }
+
+  document.querySelectorAll('[data-enquire]').forEach(btn => {
+    btn.addEventListener('click', () => prefillEnquiry(btn.dataset.enquire));
+  });
+  document.querySelectorAll('[data-prefill]').forEach(link => {
+    link.addEventListener('click', e => {
+      e.preventDefault();
+      prefillEnquiry(link.dataset.prefill, link.dataset.buyer);
+    });
+  });
+  refreshEnquiry();
+
+  /* Scene Rail Click & IntersectionObserver (no window scroll listener) */
+  const sceneEls = [...document.querySelectorAll('.scene')];
+  const railDots = [...document.querySelectorAll('.rail-dot')];
+  railDots.forEach(dot => {
+    dot.addEventListener('click', () => {
+      const targetEl = $(dot.dataset.target);
+      if (targetEl) targetEl.scrollIntoView({ behavior: reducedMotion.matches ? 'auto' : 'smooth', block: 'start' });
+    });
+  });
+
+  if ('IntersectionObserver' in window) {
+    const sceneObserver = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const idx = Number(entry.target.dataset.sceneIdx);
+          railDots.forEach((d, i) => d.classList.toggle('active', i === idx));
+        }
+      });
+    }, { rootMargin: '-40% 0px -40% 0px', threshold: 0 });
+    sceneEls.forEach(el => sceneObserver.observe(el));
+
+    const bands = [...document.querySelectorAll('.band')];
+    const visibleBands = new Set();
+    const bandObserver = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) visibleBands.add(entry.target);
+        else visibleBands.delete(entry.target);
+      });
+      document.body.classList.toggle('band-active', visibleBands.size > 0);
+    }, { rootMargin: '-18% 0px -18% 0px', threshold: 0 });
+    bands.forEach(b => bandObserver.observe(b));
+  }
+
+  /* Accessible Lightbox Modal */
+  const galleryMeta = [
+    { title: 'Our counter', sub: 'Krishna Nagar Chowk, Mathura' },
+    { title: 'Medicines', sub: 'Prescription and everyday medicines' },
+    { title: 'Medical instruments', sub: 'Home care and clinic instruments' },
+    { title: 'Diagnostic kits', sub: 'Testing and monitoring kits' },
+    { title: 'Surgical supplies', sub: 'Dressings and bulk supplies' }
+  ];
+  const galleryTriggers = [...document.querySelectorAll('.gallery-trigger')];
+  const lightboxModal = $('lightboxModal');
+  const lightboxImg = $('lightboxImg');
+  const lightboxTitle = $('lightboxTitle');
+  const lightboxSub = $('lightboxSub');
+  let lightboxIdx = 0;
+  let lastTrigger = null;
+
+  function renderLightbox() {
+    const imgEl = galleryTriggers[lightboxIdx].querySelector('img');
+    lightboxImg.src = imgEl.src || '';
+    lightboxImg.alt = imgEl.alt;
+    lightboxTitle.textContent = galleryMeta[lightboxIdx].title;
+    lightboxSub.textContent = galleryMeta[lightboxIdx].sub;
+  }
+
+  function openLightbox(idx, trigger) {
+    const imgEl = galleryTriggers[idx].querySelector('img');
+    if (!imgEl.src) {
+      showToast('Preview image is still loading');
+      return;
+    }
+    lightboxIdx = idx;
+    lastTrigger = trigger;
+    renderLightbox();
+    lightboxModal.classList.add('open');
+    lightboxModal.setAttribute('aria-hidden', 'false');
+    $('lightboxClose').focus();
+  }
+
+  function closeLightbox() {
+    lightboxModal.classList.remove('open');
+    lightboxModal.setAttribute('aria-hidden', 'true');
+    if (lastTrigger) lastTrigger.focus();
+  }
+
+  galleryTriggers.forEach(btn => {
+    btn.addEventListener('click', () => openLightbox(Number(btn.dataset.galleryIdx), btn));
+  });
+  $('lightboxClose').addEventListener('click', closeLightbox);
+  $('lightboxPrev').addEventListener('click', () => {
+    lightboxIdx = (lightboxIdx + galleryMeta.length - 1) % galleryMeta.length;
+    renderLightbox();
+  });
+  $('lightboxNext').addEventListener('click', () => {
+    lightboxIdx = (lightboxIdx + 1) % galleryMeta.length;
+    renderLightbox();
+  });
+  lightboxModal.addEventListener('click', e => {
+    if (e.target === lightboxModal) closeLightbox();
+  });
+
+  /* Printable QR Standee Modal */
+  const qrModal = $('qrModal');
+  const qrImg = $('qrImg');
+  const qrFrame = $('qrFrame');
+  let lastQrTrigger = null;
+
+  qrImg.addEventListener('error', () => qrFrame.classList.add('offline'));
+  qrImg.addEventListener('load', () => qrFrame.classList.remove('offline'));
+  if (qrImg.complete && qrImg.naturalWidth === 0) {
+    qrFrame.classList.add('offline');
+  }
+
+  function openQrModal(trigger) {
+    lastQrTrigger = trigger;
+    if (qrImg.complete && qrImg.naturalWidth === 0) {
+      qrFrame.classList.add('offline');
+    }
+    qrModal.classList.add('open');
+    qrModal.setAttribute('aria-hidden', 'false');
+    $('qrClose').focus();
+  }
+
+  function closeQrModal() {
+    qrModal.classList.remove('open');
+    qrModal.setAttribute('aria-hidden', 'true');
+    if (lastQrTrigger) lastQrTrigger.focus();
+  }
+
+  document.querySelectorAll('[data-open-qr]').forEach(btn => {
+    btn.addEventListener('click', () => openQrModal(btn));
+  });
+  $('qrClose').addEventListener('click', closeQrModal);
+  $('printQrBtn').addEventListener('click', () => window.print());
+  qrModal.addEventListener('click', e => {
+    if (e.target === qrModal) closeQrModal();
+  });
+
+  document.addEventListener('keydown', e => {
+    if (lightboxModal.classList.contains('open')) {
+      if (e.key === 'Escape') closeLightbox();
+      if (e.key === 'ArrowLeft') { lightboxIdx = (lightboxIdx + galleryMeta.length - 1) % galleryMeta.length; renderLightbox(); }
+      if (e.key === 'ArrowRight') { lightboxIdx = (lightboxIdx + 1) % galleryMeta.length; renderLightbox(); }
+    } else if (qrModal.classList.contains('open')) {
+      if (e.key === 'Escape') closeQrModal();
+    }
+  });
+
+  /* Bespoke Three.js 3D Shopfront, Marigold Toran, Festive Bulbs & 4 Product Stations */
+  if (!window.THREE) {
+    document.querySelectorAll('.gallery-placeholder').forEach(el => {
+      el.textContent = '3D preview unavailable';
+    });
+    return;
+  }
+
+  let R;
+  try {
+    R = new THREE.WebGLRenderer({ canvas: $('stage'), antialias: true });
+  } catch (e) {
+    $('stage').hidden = true;
+    document.querySelectorAll('.gallery-placeholder').forEach(el => {
+      el.textContent = '3D preview unavailable';
+    });
+    return;
+  }
+
+  const T = THREE;
+  R.setPixelRatio(Math.min(devicePixelRatio, 1.75));
+  R.outputEncoding = T.sRGBEncoding;
+  R.shadowMap.enabled = true;
+  R.shadowMap.type = T.PCFSoftShadowMap;
+
+  const S = new T.Scene();
+  S.background = new T.Color(0xffffff);
+  S.fog = new T.Fog(0xffffff, 16, 30);
+  const cam = new T.PerspectiveCamera(34, 1, 0.1, 80);
+  S.add(new T.HemisphereLight(0xffffff, 0xd9e8df, 0.5));
+
+  /* studio reflections, generated in code */
+  const es = new T.Scene();
+  es.background = new T.Color(0x8d9691);
+  [
+    [0xfff6e6, 2.2, [0, 8, 4], [10, 1, 4]],
+    [0xffffff, 1.2, [-9, 2, 3], [1, 6, 5]],
+    [0xe8fff3, 1, [9, 1, -2], [1, 7, 5]],
+    [0xffe2b0, 1, [0, 0, 10], [5, 2, 1]]
+  ].forEach(([c, i, p, d]) => {
+    const o = new T.Mesh(
+      new T.BoxGeometry(...d),
+      new T.MeshBasicMaterial({ color: new T.Color(c).multiplyScalar(i) })
+    );
+    o.position.set(...p);
+    es.add(o);
+  });
+  const pm = new T.PMREMGenerator(R);
+  S.environment = pm.fromScene(es, 0.03).texture;
+  pm.dispose();
+
+  const dot = document.createElement('canvas');
+  dot.width = dot.height = 128;
+  {
+    const c = dot.getContext('2d');
+    const gr = c.createRadialGradient(64, 64, 0, 64, 64, 64);
+    gr.addColorStop(0, 'rgba(255,255,255,1)');
+    gr.addColorStop(0.35, 'rgba(255,255,255,.35)');
+    gr.addColorStop(1, 'rgba(255,255,255,0)');
+    c.fillStyle = gr;
+    c.fillRect(0, 0, 128, 128);
+  }
+  const dotTex = new T.CanvasTexture(dot);
+
+  function glowAt(p, x, y, z, size, color, op) {
+    const o = new T.Sprite(
+      new T.SpriteMaterial({ map: dotTex, color, opacity: op, transparent: true, depthWrite: false, fog: false })
+    );
+    o.position.set(x, y, z);
+    o.scale.set(size, size, 1);
+    p.add(o);
+    return o;
+  }
+
+  const cursor = new T.PointLight(0xffe2ae, 0.15, 9);
+  S.add(cursor);
+  const sun = new T.DirectionalLight(0xfff6e8, 0.45);
+  sun.position.set(4, 8, 7);
+  S.add(sun);
+  S.add(sun.target);
+  sun.castShadow = true;
+  sun.shadow.mapSize.set(1024, 1024);
+  Object.assign(sun.shadow.camera, { left: -7, right: 7, top: 7, bottom: -7 });
+
+  const mat = (c, r = 0.5, m = 0, x = {}) =>
+    new T.MeshStandardMaterial(
+      Object.assign({ color: new T.Color(c).convertSRGBToLinear(), roughness: r, metalness: m, envMapIntensity: m > 0.5 ? 1.1 : 0.45 }, x)
+    );
+
+  const white = mat('#f2f5f1', 0.35);
+  const green = mat('#127350', 0.45);
+  const brass = mat('#d9aa57', 0.28, 0.75);
+  const wood = mat('#6b4428', 0.65);
+  const steel = mat('#cfd8dc', 0.22, 0.85);
+  const dark = mat('#12233a', 0.4);
+  const amber = new T.MeshPhysicalMaterial({
+    color: new T.Color('#c9741c').convertSRGBToLinear(),
+    roughness: 0.06,
+    metalness: 0.15,
+    clearcoat: 1,
+    clearcoatRoughness: 0.05,
+    transparent: true,
+    opacity: 0.82,
+    envMapIntensity: 1.8
+  });
+  const red = mat('#c4483d', 0.4);
+  const blue = mat('#2f6fb0', 0.4);
+
+  function mesh(g, m, p, x = 0, y = 0, z = 0) {
+    const o = new T.Mesh(g, m);
+    o.position.set(x, y, z);
+    o.castShadow = o.receiveShadow = true;
+    p.add(o);
+    return o;
+  }
+  const box = (w, h, d, m, p, x, y, z) => mesh(new T.BoxGeometry(w, h, d), m, p, x, y, z);
+  const cyl = (a, b, h, m, p, x, y, z) => mesh(new T.CylinderGeometry(a, b, h, 48), m, p, x, y, z);
+  const tube = (pts, r, m, p) =>
+    mesh(new T.TubeGeometry(new T.CatmullRomCurve3(pts.map(a => new T.Vector3(...a))), 90, r, 14), m, p);
+
+  const floor = mesh(new T.PlaneGeometry(200, 60), new T.ShadowMaterial({ opacity: 0.09 }), S, 30, -2, 0);
+  floor.rotation.x = -Math.PI / 2;
+  floor.castShadow = false;
+
+  const spin = [];
+  const floaters = [];
+
+  function capsule(p, x, y, z, a, b, s = 1) {
+    const g = new T.Group();
+    g.position.set(x, y, z);
+    g.scale.setScalar(s);
+    p.add(g);
+    [[1, a], [-1, b]].forEach(([d, m]) => {
+      cyl(0.17, 0.17, 0.34, m, g, 0, d * 0.17, 0);
+      mesh(new T.SphereGeometry(0.17, 32, 20), m, g, 0, d * 0.34, 0);
+    });
+    g.rotation.set(Math.random() * 3, 0, Math.random() * 3);
+    floaters.push({ g, y, o: Math.random() * 6 });
+    return g;
+  }
+
+  /* Shopfront */
+  const shop = new T.Group();
+  S.add(shop);
+  box(5.4, 4.3, 0.3, mat('#e3f2e9', 0.8), shop, 0, 0.15, -1.2);
+  [-2.75, 2.75].forEach(x => box(0.22, 4.5, 0.5, brass, shop, x, 0.25, -0.9));
+  const cols = ['#f2f5f1', '#7fbf9f', '#d9aa57', '#c4483d', '#2f6fb0'].map(c => mat(c, 0.5));
+  [-0.45, 0.35, 1.15].forEach((y, r) => {
+    box(5, 0.09, 0.6, wood, shop, 0, y, -0.8);
+    for (let x = -2.3, i = r; x < 2.3; i++) {
+      const w = 0.24 + ((i * 7) % 5) * 0.05;
+      const h = 0.34 + ((i * 3) % 4) * 0.08;
+      box(w, h, 0.3, cols[(i * 2) % 5], shop, x + w / 2, y + 0.05 + h / 2, -0.8);
+      x += w + 0.09;
+    }
+  });
+  box(5, 1.25, 0.9, white, shop, 0, -1.37, 0.35);
+  box(5.2, 0.14, 1.1, wood, shop, 0, -0.68, 0.35);
+  box(5, 0.12, 0.02, green, shop, 0, -1.15, 0.81);
+
+  const sc = document.createElement('canvas');
+  sc.width = 1024;
+  sc.height = 256;
+  const tex = new T.CanvasTexture(sc);
+  tex.encoding = T.sRGBEncoding;
+  tex.anisotropy = 8;
+
+  function sign() {
+    const c = sc.getContext('2d');
+    c.fillStyle = '#f6f3e8';
+    c.fillRect(0, 0, 1024, 256);
+    c.strokeStyle = '#0f3326';
+    c.lineWidth = 12;
+    c.strokeRect(20, 20, 984, 216);
+    c.fillStyle = '#0f3326';
+    c.textAlign = 'center';
+    c.font = "700 98px 'Anek Devanagari', sans-serif";
+    c.fillText('बंसल मेडिकल स्टोर', 512, 135);
+    c.font = "700 44px 'Anek Latin', sans-serif";
+    c.fillText('BANSAL MEDICAL STORE', 512, 204);
+    tex.needsUpdate = true;
+  }
+  sign();
+  if (document.fonts) {
+    Promise.all([
+      document.fonts.load("700 90px 'Anek Devanagari'", 'बंसल'),
+      document.fonts.load("700 44px 'Anek Latin'")
+    ]).then(sign, () => {});
+  }
+
+  box(5.6, 1.45, 0.25, brass, shop, 0, 2.3, -0.55);
+  const face = new T.Mesh(
+    new T.PlaneGeometry(5.4, 1.3),
+    new T.MeshBasicMaterial({ map: tex, toneMapped: false })
+  );
+  face.position.set(0, 2.3, -0.415);
+  shop.add(face);
+
+  const cross = new T.Group();
+  cross.position.set(2.05, 0, 0.5);
+  shop.add(cross);
+  const glow = mat('#35d68c', 0.4, 0, { emissive: new T.Color('#0c8a4e') });
+  box(0.6, 0.2, 0.16, glow, cross);
+  box(0.2, 0.6, 0.16, glow, cross);
+  spin.push(cross);
+  cyl(0.04, 0.04, 0.35, brass, shop, 2.05, -0.45, 0.5);
+  cyl(0.22, 0.26, 0.5, amber, shop, -1.8, -0.36, 0.45);
+  cyl(0.14, 0.14, 0.14, white, shop, -1.8, -0.04, 0.45);
+  const lamp = new T.PointLight(0xffd59a, 0.9, 9);
+  lamp.position.set(0, 1.4, 1.2);
+  shop.add(lamp);
+
+  /* Marigold toran and festive bulbs */
+  const bud = new T.IcosahedronGeometry(0.085, 1);
+  const dummy = new T.Object3D();
+  ['#ff8a00', '#ffc21a'].forEach((c, n) => {
+    const pts = [];
+    for (let k = 0; k < 4; k++) {
+      for (let j = 0; j <= 12; j++) {
+        if ((j >> 1) % 2 !== n) continue;
+        const u = j / 12;
+        pts.push([-2.6 + (k + u) * 1.3, 1.6 - Math.sin(u * Math.PI) * 0.28, -0.28]);
+      }
+    }
+    for (const x of [-2.6, 0, 2.6]) {
+      for (let j = 1; j < 7; j++) {
+        if (j % 2 === n) pts.push([x, 1.6 - j * 0.13, -0.25]);
+      }
+    }
+    const im = new T.InstancedMesh(bud, mat(c, 0.8), pts.length);
+    pts.forEach((v, i) => {
+      dummy.position.set(...v);
+      dummy.rotation.set(i, i * 2, 0);
+      dummy.updateMatrix();
+      im.setMatrixAt(i, dummy.matrix);
+    });
+    im.castShadow = true;
+    shop.add(im);
+  });
+
+  const bulbs = [];
+  for (let i = 0; i < 13; i++) {
+    const x = -2.7 + i * 0.45;
+    const y = 3.17 + (i % 2) * 0.04;
+    mesh(new T.SphereGeometry(0.045, 12, 8), new T.MeshBasicMaterial({ color: 0xffdc8a }), shop, x, y, -0.4).castShadow = false;
+    bulbs.push(glowAt(shop, x, y, -0.35, 0.45, 0xffb84d, 0.7));
+  }
+
+  function label(p, r, h, y, x, z) {
+    const c = document.createElement('canvas');
+    c.width = 1024;
+    c.height = 256;
+    const g = c.getContext('2d');
+    g.fillStyle = '#fbf8ee';
+    g.fillRect(0, 0, 1024, 256);
+    g.fillStyle = '#0f3326';
+    g.textAlign = 'center';
+    g.font = "800 92px 'Anek Latin', sans-serif";
+    g.fillText('BANSAL', 512, 112);
+    g.font = "600 40px 'Anek Latin', sans-serif";
+    g.fillText('Medical Store, Mathura', 512, 176);
+    g.fillRect(312, 206, 400, 10);
+    const t = new T.CanvasTexture(c);
+    t.encoding = T.sRGBEncoding;
+    t.anisotropy = 8;
+    const o = new T.Mesh(
+      new T.CylinderGeometry(r, r, h, 48, 1, true, -Math.PI * 0.6, Math.PI * 1.2),
+      new T.MeshStandardMaterial({ map: t, roughness: 0.5 })
+    );
+    o.position.set(x, y, z);
+    p.add(o);
+  }
+
+  /* Product stations */
+  function station(i) {
+    const g = new T.Group();
+    g.position.x = i * 12;
+    S.add(g);
+    cyl(1.8, 1.95, 0.6, white, g, 0, -1.7, 0);
+    cyl(1.82, 1.82, 0.07, green, g, 0, -1.37, 0);
+    const item = new T.Group();
+    g.add(item);
+    spin.push(item);
+    const halo = mesh(new T.TorusGeometry(2.5, 0.025, 8, 120), green, g, 0, 0.2, -1.4);
+    halo.castShadow = false;
+    glowAt(g, 0, 0.3, -1.8, 7, 0xbfe8d2, 0.55);
+    [2.6, 3.5].forEach(r => {
+      const o = mesh(new T.TorusGeometry(r, 0.012, 6, 140), green, g, 0, -1.98, 0);
+      o.rotation.x = Math.PI / 2;
+      o.castShadow = false;
+    });
+    return [g, item];
+  }
+
+  /* Station 1: Medicines */
+  let [g, it] = station(1);
+  [[-0.55, 1.7, 0.55], [0.65, 1.25, 0.42]].forEach(([x, h, r], i) => {
+    cyl(r, r, h, i ? white : amber, it, x, -1.33 + h / 2, i ? 0.3 : -0.2);
+    cyl(r * 0.7, r * 0.7, 0.24, i ? green : white, it, x, -1.21 + h, i ? 0.3 : -0.2);
+    label(it, r + 0.012, h * 0.42, -1.33 + h * 0.45, x, i ? 0.3 : -0.2);
+  });
+  capsule(g, -1.6, 0.9, 0.4, red, white);
+  capsule(g, 1.5, 1.3, 0, green, white);
+  capsule(g, 0.5, 1.8, -0.4, brass, white, 0.8);
+  capsule(g, 1.7, -0.2, 0.8, blue, white, 0.8);
+  capsule(g, -1.3, -0.3, 1.1, brass, green, 0.7);
+
+  /* Station 2: Medical instruments */
+  [g, it] = station(2);
+  tube([[-0.6, 1.6, 0], [-0.75, 0.9, 0], [-0.3, 0.3, 0], [0, 0, 0]], 0.055, steel, it);
+  tube([[0.6, 1.6, 0], [0.75, 0.9, 0], [0.3, 0.3, 0], [0, 0, 0]], 0.055, steel, it);
+  tube([[0, 0, 0], [-0.1, -0.6, 0.1], [0.35, -1, 0.2], [1, -0.7, 0.2], [1.05, 0, 0.2]], 0.095, dark, it);
+  [-0.6, 0.6].forEach(x => mesh(new T.SphereGeometry(0.11, 24, 16), dark, it, x, 1.63, 0));
+  const head = cyl(0.42, 0.42, 0.18, steel, it, 1.05, 0.22, 0.2);
+  head.rotation.x = Math.PI / 2;
+  cyl(0.3, 0.3, 0.2, white, head, 0, 0, 0);
+
+  /* Station 3: Diagnostic kits */
+  [g, it] = station(3);
+  box(1.35, 2.1, 0.34, white, it, -0.2, -0.2, 0);
+  box(1.05, 0.85, 0.06, dark, it, -0.2, 0.18, 0.18);
+  const lcd = mat('#7ee8b5', 0.3, 0, { emissive: new T.Color('#1b7d55') });
+  [[-0.45, 0.2], [-0.3, 0.3], [-0.15, 0.05], [0, 0.38], [0.15, 0.2]].forEach(([x, y], i, a) => {
+    if (i) tube([[a[i - 1][0], a[i - 1][1], 0.23], [x, y, 0.23]], 0.022, lcd, it);
+  });
+  const btn = cyl(0.2, 0.2, 0.1, green, it, -0.2, -0.72, 0.19);
+  btn.rotation.x = Math.PI / 2;
+  [0.9, 1.25].forEach((x, i) => {
+    cyl(0.14, 0.14, 1.5, i ? blue : white, it, x, -0.5, 0.1);
+    cyl(0.155, 0.155, 0.3, i ? white : red, it, x, 0.38, 0.1);
+  });
+
+  /* Station 4: Surgical supplies */
+  [g, it] = station(4);
+  box(2, 1.2, 0.9, white, it, 0, -0.75, -0.2);
+  box(0.55, 0.16, 0.03, green, it, 0, -0.7, 0.27);
+  box(0.16, 0.55, 0.03, green, it, 0, -0.7, 0.27);
+  tube([[-0.4, -0.15, -0.2], [-0.3, 0.2, -0.2], [0.3, 0.2, -0.2], [0.4, -0.15, -0.2]], 0.06, steel, it);
+  const roll = cyl(0.45, 0.45, 0.55, mat('#efe9dc', 0.95), it, 1.15, -0.9, 0.75);
+  roll.rotation.z = Math.PI / 2;
+  cyl(0.17, 0.17, 0.57, wood, roll, 0, 0, 0);
+  mesh(new T.TorusGeometry(0.36, 0.13, 18, 48), white, it, -1.15, -0.85, 0.75);
+  capsule(g, -1.4, 1, 0, white, blue, 0.6);
+  capsule(g, 1.3, 1.2, 0.2, white, green, 0.6);
+
+  /* Drifting light motes */
+  const N = innerWidth < 860 ? 220 : 500;
+  const pos = new Float32Array(N * 3);
+  for (let i = 0; i < N; i++) {
+    pos.set([Math.random() * 58 - 5, Math.random() * 7 - 2, Math.random() * 7 - 3], i * 3);
+  }
+  const dg = new T.BufferGeometry();
+  dg.setAttribute('position', new T.BufferAttribute(pos, 3));
+  const motes = new T.Points(
+    dg,
+    new T.PointsMaterial({ map: dotTex, color: 0xe7a93f, size: 0.08, transparent: true, opacity: 0.55, depthWrite: false })
+  );
+  S.add(motes);
+
+  let t0 = 0;
+  function stills() {
+    const imgs = document.querySelectorAll('#galleryGrid img');
+    R.setSize(720, 540, false);
+    cam.clearViewOffset();
+    cam.aspect = 4 / 3;
+    cam.updateProjectionMatrix();
+    imgs.forEach((im, i) => {
+      const x = i * 12;
+      const d = i ? 9 : 11;
+      cam.position.set(x, 1.1, d);
+      cam.lookAt(x, i ? -0.1 : 0.35, 0);
+      S.fog.near = d + 4;
+      S.fog.far = d + 18;
+      sun.position.set(x + 4, 8, 7);
+      sun.target.position.set(x, 0, 0);
+      sun.target.updateMatrixWorld();
+      R.render(S, cam);
+      im.src = R.domElement.toDataURL('image/jpeg', 0.9);
+      im.classList.add('loaded');
+      const ph = im.parentElement.querySelector('.gallery-placeholder');
+      if (ph) ph.hidden = true;
+    });
+    size();
+  }
+
+  /* Scroll drives the camera via rAF loop (no scroll event listener) */
+  const stops = [0, 1, 2, 3, 4, 2.5, 0];
+  let last = 0, w = 0, h = 0, cur = 0, px = 0, py = 0, mx = 0;
+  const headerEl = $('siteHeader');
+
+  function size() {
+    w = innerWidth;
+    h = innerHeight;
+    R.setSize(w, h, false);
+    cam.aspect = w / h;
+    if (w >= 860) cam.setViewOffset(w, h, -w * 0.2, 0, w, h);
+    else cam.setViewOffset(w, h, 0, h * 0.15, w, h);
+    cam.updateProjectionMatrix();
+  }
+  addEventListener('resize', size);
+  size();
+  addEventListener('pointermove', e => {
+    px = e.clientX / innerWidth - 0.5;
+    py = e.clientY / innerHeight - 0.5;
+  });
+
+  function target() {
+    const c = scrollY + h / 2;
+    let i = 0;
+    const mid = s => s.offsetTop + s.offsetHeight / 2;
+    while (i < sceneEls.length - 1 && c > mid(sceneEls[i + 1])) i++;
+    if (i >= sceneEls.length - 1) return i;
+    const k = Math.min(1, Math.max(0, (c - mid(sceneEls[i])) / Math.max(1, mid(sceneEls[i + 1]) - mid(sceneEls[i]))));
+    return i + k * k * (3 - 2 * k);
+  }
+
+  function frame(t) {
+    t *= 0.001;
+    const q = reducedMotion.matches;
+    const want = target();
+    const dt = Math.min(0.5, t - (last || t));
+    last = t;
+    cur += (want - cur) * (q ? 1 : 1 - Math.exp(-dt * 5));
+
+    const i = Math.min(Math.floor(cur), stops.length - 2);
+    const k = cur - i;
+    const x = (stops[i] + (stops[i + 1] - stops[i]) * k) * 12;
+    const shopness = Math.max(0, 1 - Math.abs(x) / 12);
+    const fit = Math.max(1, (w >= 860 ? 1.15 : 0.72) / (w / h));
+    const dist = (9.5 + shopness * 4) * Math.min(fit, 1.9) * (w < 860 ? 1 + 0.22 * shopness : 1);
+
+    mx += ((q ? 0 : px) - mx) * 0.05;
+    t0 = t0 || t;
+    const intro = q ? 1 : Math.min(1, (t - t0) / 2.6);
+    const e = 1 - Math.pow(1 - intro, 3);
+
+    cam.position.set(x + mx * 2.4 + (1 - e) * 3, 1.1 - (q ? 0 : py) * 1.2 + (1 - e) * 1.6, dist + (1 - e) * 7);
+    cursor.position.set(x + (q ? 0 : px) * 7, 1 - (q ? 0 : py) * 4, 2.6);
+
+    const maxScroll = Math.max(1, document.documentElement.scrollHeight - h);
+    $('bar').style.transform = `scaleX(${Math.min(1, scrollY / maxScroll)})`;
+    headerEl.classList.toggle('scrolled', scrollY > 12);
+
+    if (!q) {
+      motes.position.y = Math.sin(t * 0.25) * 0.3;
+      motes.position.x = Math.sin(t * 0.1) * 0.6;
+      bulbs.forEach((b, idx) => { b.material.opacity = 0.55 + 0.25 * Math.sin(t * 2 + idx * 1.7); });
+      spin.forEach(o => { o.rotation.y = o === cross ? t * 1.2 : Math.sin(t * 0.5 + o.parent.position.x) * 0.45; });
+      floaters.forEach(f => {
+        f.g.position.y = f.y + Math.sin(t + f.o) * 0.12;
+        f.g.rotation.x += 0.004;
+      });
+    }
+
+    cam.lookAt(x, 0.25, 0);
+    S.fog.near = dist + 4;
+    S.fog.far = dist + 18;
+    sun.position.set(x + 4, 8, 7);
+    sun.target.position.set(x, 0, 0);
+    R.render(S, cam);
+    requestAnimationFrame(frame);
+  }
+
+  (document.fonts ? document.fonts.ready : Promise.resolve()).then(() => setTimeout(() => { sign(); stills(); }, 300));
+  requestAnimationFrame(frame);
 })();
 </script>
-
-</body></html>
+</body>
+</html>
