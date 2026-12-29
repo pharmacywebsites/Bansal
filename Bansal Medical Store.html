@@ -1,0 +1,217 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Bansal Medical Store</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="claude:search" content="3D website preview for Bansal Medical Store, a pharmacy in Krishna Nagar, Mathura. Scroll through a shopfront and product categories, then prepare a WhatsApp enquiry. Deep green, white and brass, built with Three.js.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Devanagari:wght@700&family=Anek+Latin:wdth,wght@75..125,400..800&display=swap">
+<style>
+/* Layout: fixed 3D stage, one scene per scroll section; text left on wide screens, bottom on phones */
+:root{--ground:#ffffff;--panel:rgba(255,255,255,.9);--ink:#10382b;--soft:#4a665b;--brass:#12805a;--line:#d5eade;--f:'Anek Latin',system-ui,sans-serif;color-scheme:light}
+body{background:var(--ground);color:var(--ink);font:400 17px/1.55 var(--f)}
+#stage{position:fixed;inset:0;width:100%;height:100%;z-index:0}
+main,header{position:relative;z-index:1}
+.stock{background:#f5faf7;padding-block:64px}.stock>div{max-width:1100px;margin:0 auto}.stock label{max-width:420px}
+.stock>div{max-width:820px}
+.tablewrap{margin-top:20px;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;box-shadow:0 18px 50px rgba(16,56,43,.08)}
+table{width:100%;border-collapse:collapse;text-align:left}
+thead th{background:#12805a;color:#fff;font-size:15px;padding:14px 16px}
+tbody th,td{padding:13px 16px;border-top:1px solid var(--line);vertical-align:middle}
+tbody tr:nth-child(even){background:#f7fbf9}tbody tr:hover{background:#eaf6f0}
+tbody th{font-weight:700}small{display:block;font-weight:400;font-size:13px;color:var(--soft)}
+th:last-child,td:last-child{width:1%;white-space:nowrap}
+.st{display:inline-flex;align-items:center;gap:7px;padding:4px 11px;border-radius:99px;font-size:13px;font-weight:700;background:#dcf0e5;color:#0d5c3f}
+.st::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}td:nth-child(2){width:1%;white-space:nowrap}time{font-size:14px;color:var(--soft);font-variant-numeric:tabular-nums}
+@media (max-width:600px){thead th,tbody th,td{padding-left:10px;padding-right:10px}thead th{font-size:12px}tbody th,td{padding-left:8px;padding-right:8px}tbody th{font-size:14px}.st{padding:3px 8px;font-size:12px;gap:5px}time{font-size:12px}thead th:last-child{white-space:normal}td:nth-child(3){white-space:nowrap}.st{font-size:11px;padding:3px 6px}}
+.st.out{background:#fdeae7;color:#a12f22}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:2;flex-wrap:wrap;background:rgba(255,255,255,.95);border-bottom:1px solid var(--line)}
+header .btn{min-height:44px;padding:0 14px;font-size:15px}
+#about,#enquire,#stock{scroll-margin-top:110px}
+@media (max-width:600px){header{padding-block:10px;gap:8px}header nav{width:100%;flex-wrap:nowrap;gap:8px}header nav .btn{flex:1 1 auto;padding:0 6px;font-size:14px;white-space:nowrap}}
+.about{background:#fff;padding-block:64px}
+.about>div{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:36px}
+dl{margin:0}dt{font-weight:700}dd{margin:0 0 14px;color:var(--soft);border-bottom:1px solid var(--line);padding-bottom:10px}
+.gallery{background:#f5faf7;padding-block:64px}
+.shots{display:grid;grid-template-columns:1fr;gap:18px;max-width:1100px;margin:0 auto}
+.shots h2{grid-column:1/-1}
+@media (min-width:760px){.shots{grid-template-columns:repeat(3,minmax(0,1fr))}.ask{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:14px;padding:24px;border-radius:6px;background:var(--brass);color:#fff;font-size:22px;font-weight:700}.ask a{background:#fff;color:#10382b;border-color:#fff}}
+figure{margin:0;background:#fff;border:1px solid var(--line);border-radius:6px;overflow:hidden}
+figure img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+figcaption{padding:12px 16px;font-weight:700}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;background:none}
+#bar{position:fixed;left:0;top:env(safe-area-inset-top,0px);height:3px;width:100%;background:#f2a93b;transform-origin:0 50%;transform:scaleX(0);z-index:3}
+.btn{transition:transform .2s,box-shadow .2s}.btn:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(18,128,90,.22)}
+@media (prefers-reduced-motion:reduce){.btn{transition:none}}
+.g{padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+header{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-block:16px;font-weight:700;font-stretch:115%}
+a{color:var(--brass)}
+.scene{min-height:100vh;min-height:100svh;display:flex;align-items:flex-end;padding-block:24px;box-sizing:border-box}
+.card{width:100%;max-width:460px;background:var(--panel);border:1px solid var(--line);border-radius:4px;padding:24px;box-sizing:border-box;backdrop-filter:blur(10px)}
+@media (min-width:860px){.scene{align-items:center;padding-left:7vw}.card{padding:36px}}
+h1,h2{margin:0 0 14px;line-height:1.02;font-stretch:80%;font-weight:800;text-wrap:balance}
+h1{font-size:clamp(40px,6vw,68px)}h2{font-size:clamp(34px,4.4vw,48px)}
+p{margin:0 0 18px;color:var(--soft)}
+.row{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:3px;border:1px solid var(--brass);background:transparent;color:var(--ink);font:600 16px var(--f);text-decoration:none;cursor:pointer}
+.btn.main{background:var(--brass);color:#fff}
+.card{box-shadow:0 18px 50px rgba(16,56,43,.10)}
+:focus-visible{outline:3px solid #10382b;outline-offset:2px}
+label{display:block;font-weight:600;font-size:14px;margin-bottom:10px}
+input,textarea{display:block;width:100%;box-sizing:border-box;margin-top:4px;padding:11px 12px;font:16px var(--f);color:var(--ink);background:#fff;border:1px solid #6d897d;border-radius:3px}
+.tel{font-size:30px;font-weight:700;color:var(--ink);user-select:all;margin-bottom:8px}
+footer{background:#f1f9f4;padding-block:32px;font-size:14px;color:var(--soft);position:relative;z-index:1}
+</style>
+<canvas id="stage" aria-hidden="true"></canvas>
+<div id="bar" aria-hidden="true"></div>
+<header class="g"><span>Bansal Medical Store</span><nav class="row" aria-label="Main"><a class="btn" href="#about">About pharmacy</a><a class="btn main" href="#stock">Check stock</a><a class="btn" href="#contact">Contact</a></nav></header>
+<main>
+<section class="scene g"><div class="card"><h1>Serving Mathura for over 50 years</h1><p>Medicines, medical instruments, diagnostic kits and surgical supplies at Krishna Nagar Chowk, retail and wholesale.</p><div class="row"><a class="btn main" href="#enquire">Enquire about a product</a><a class="btn" href="#medicines">Take the tour</a></div></div></section>
+<section class="scene g" id="medicines"><div class="card"><h2>Medicines</h2><p>Prescription and everyday medicines. Bring your prescription and our pharmacist will check it before dispensing.</p><a class="btn" href="#enquire">Ask about a medicine</a></div></section>
+<section class="scene g"><div class="card"><h2>Medical instruments</h2><p>Stethoscopes and other instruments for home care and clinic use.</p><a class="btn" href="#enquire">Ask about an instrument</a></div></section>
+<section class="scene g"><div class="card"><h2>Diagnostic kits</h2><p>Testing and monitoring kits. Ask us which ones are in stock.</p><a class="btn" href="#enquire">Ask about a kit</a></div></section>
+<section class="scene g"><div class="card"><h2>Surgical supplies</h2><p>Dressings and surgical items for patients, clinics and bulk buyers.</p><a class="btn" href="#enquire">Send a bulk enquiry</a></div></section>
+<section class="about g" id="about"><div>
+<div><h2>About the pharmacy</h2><p>Bansal Medical Store has served Mathura from Krishna Nagar Chowk, near Ramlila Maidan, for over 50 years. We supply medicines, medical instruments, diagnostic kits and surgical items, in retail and wholesale.</p><p>Stock changes daily, so please check with us before you travel.</p><a class="btn main" href="#stock">Check stock</a></div>
+<dl><dt>Drug licence number</dt><dd>Added after verification</dd><dt>Licence holder</dt><dd>Added after verification</dd><dt>Registered pharmacist</dt><dd>Added after verification</dd><dt>Pharmacist registration number</dt><dd>Added after verification</dd></dl>
+</div></section>
+<section class="stock g" id="stock"><div><h2>Medicine stock</h2><p>Sample list for preview. This is not the shop's actual stock.</p>
+<label for="find">Search medicines<input id="find" type="search"></label><p id="none" role="status" hidden>No medicine in this sample list matches.</p><div class="tablewrap"><table><thead><tr><th scope="col">Medicine</th><th scope="col">Availability</th><th scope="col">Last updated</th></tr></thead><tbody><tr><th scope="row">Paracetamol 500 mg<small>Tablet, fever and pain</small></th><td><span class="st">In stock</span></td><td><time datetime="2026-12-28">28 Dec<span class="yr"> 2026</span></time></td></tr><tr><th scope="row">Cetirizine 10 mg<small>Tablet, allergy</small></th><td><span class="st">In stock</span></td><td><time datetime="2026-12-28">28 Dec<span class="yr"> 2026</span></time></td></tr><tr><th scope="row">ORS sachet<small>Oral rehydration salts</small></th><td><span class="st">In stock</span></td><td><time datetime="2026-12-27">27 Dec<span class="yr"> 2026</span></time></td></tr><tr><th scope="row">Antacid gel<small>Syrup, acidity</small></th><td><span class="st">In stock</span></td><td><time datetime="2026-12-28">28 Dec<span class="yr"> 2026</span></time></td></tr><tr><th scope="row">Ibuprofen 400 mg<small>Tablet, pain relief</small></th><td><span class="st">In stock</span></td><td><time datetime="2026-12-26">26 Dec<span class="yr"> 2026</span></time></td></tr><tr><th scope="row">Vitamin C 500 mg<small>Chewable tablet</small></th><td><span class="st">In stock</span></td><td><time datetime="2026-12-27">27 Dec<span class="yr"> 2026</span></time></td></tr><tr><th scope="row">Calcium with vitamin D3<small>Tablet, supplement</small></th><td><span class="st out">Out of stock</span></td><td><time datetime="2026-12-24">24 Dec<span class="yr"> 2026</span></time></td></tr><tr><th scope="row">Amoxicillin 500 mg<small>Capsule, antibiotic. Prescription needed</small></th><td><span class="st">In stock</span></td><td><time datetime="2026-12-28">28 Dec<span class="yr"> 2026</span></time></td></tr><tr><th scope="row">Azithromycin 500 mg<small>Tablet, antibiotic. Prescription needed</small></th><td><span class="st out">Out of stock</span></td><td><time datetime="2026-12-23">23 Dec<span class="yr"> 2026</span></time></td></tr><tr><th scope="row">Metformin 500 mg<small>Tablet, diabetes. Prescription needed</small></th><td><span class="st">In stock</span></td><td><time datetime="2026-12-27">27 Dec<span class="yr"> 2026</span></time></td></tr><tr><th scope="row">Amlodipine 5 mg<small>Tablet, blood pressure. Prescription needed</small></th><td><span class="st">In stock</span></td><td><time datetime="2026-12-26">26 Dec<span class="yr"> 2026</span></time></td></tr><tr><th scope="row">Pantoprazole 40 mg<small>Tablet, acidity. Prescription needed</small></th><td><span class="st">In stock</span></td><td><time datetime="2026-12-28">28 Dec<span class="yr"> 2026</span></time></td></tr></tbody></table></div></div></section>
+<section class="gallery g" id="gallery" hidden><div class="shots"><h2>At a glance</h2><figure><img alt="Illustration: our counter"><figcaption>Our counter</figcaption></figure><figure><img alt="Illustration: medicines"><figcaption>Medicines</figcaption></figure><figure><img alt="Illustration: medical instruments"><figcaption>Medical instruments</figcaption></figure><figure><img alt="Illustration: diagnostic kits"><figcaption>Diagnostic kits</figcaption></figure><figure><img alt="Illustration: surgical supplies"><figcaption>Surgical supplies</figcaption></figure><div class="ask">Looking for something else?<a class="btn" href="#enquire">Ask us</a></div></div></section>
+<section class="scene g" id="enquire"><div class="card"><h2>Ask about a product</h2><p>Tell us what you need and we will confirm if it is available.</p>
+<form id="f"><label for="n">Your name<input id="n" required autocomplete="name"></label><label for="pr">Product or medicine<input id="pr" required></label><label for="q">Quantity<input id="q"></label><button class="btn main" type="submit">Prepare WhatsApp message</button></form>
+<div id="out" hidden><p style="margin-top:14px">Your message is ready. It is not sent until you press send in WhatsApp, and it is not a confirmed order.</p><a class="btn main" id="wa" target="_blank" rel="noopener">Open WhatsApp</a></div></div></section>
+<section class="scene g" id="contact"><div class="card"><h2>Visit the counter</h2><p>Krishna Nagar Chowk, near Ramlila Maidan, Mathura, Uttar Pradesh 281004. Call to confirm opening hours.</p><div class="tel">+91 89790 31425</div><div class="row"><button class="btn main" id="copy" type="button">Copy number</button><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Bansal+Medical+Store+Krishna+Nagar+Mathura">Get directions</a></div></div></section>
+</main>
+<footer class="g">Design preview. Drug licence and registered pharmacist details will be added after verification.</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+const $=id=>document.getElementById(id);
+$('f').addEventListener('submit',e=>{e.preventDefault();const t=`Hello Bansal Medical Store, I would like to enquire about availability.\nName: ${$('n').value}\nProduct: ${$('pr').value}\nQuantity: ${$('q').value||'-'}`;$('wa').href='https://wa.me/918979031425?text='+encodeURIComponent(t);$('out').hidden=false});
+$('find').addEventListener('input',e=>{const q=e.target.value.trim().toLowerCase();let n=0;document.querySelectorAll('.stock tbody tr').forEach(r=>{r.hidden=!r.cells[0].textContent.toLowerCase().includes(q);if(!r.hidden)n++});$('none').hidden=n>0});
+$('f').addEventListener('input',()=>$('out').hidden=true);
+$('copy').onclick=()=>{const fail=()=>{getSelection().selectAllChildren(document.querySelector('.tel'));$('copy').textContent='Number selected'};navigator.clipboard?navigator.clipboard.writeText('+918979031425').then(()=>$('copy').textContent='Copied',fail):fail()};
+
+(function(){
+if(!window.THREE)return;
+let R;try{R=new THREE.WebGLRenderer({canvas:$('stage'),antialias:true})}catch(e){$('stage').hidden=true;return}
+const T=THREE,still=matchMedia('(prefers-reduced-motion: reduce)');
+R.setPixelRatio(Math.min(devicePixelRatio,1.75));R.outputEncoding=T.sRGBEncoding;R.shadowMap.enabled=true;R.shadowMap.type=T.PCFSoftShadowMap;
+const S=new T.Scene();S.background=new T.Color(0xffffff);S.fog=new T.Fog(0xffffff,16,30);
+const cam=new T.PerspectiveCamera(34,1,.1,80);
+S.add(new T.HemisphereLight(0xffffff,0xd9e8df,.5));
+/* studio reflections, generated in code */
+const es=new T.Scene();es.background=new T.Color(0x8d9691);
+[[0xfff6e6,2.2,[0,8,4],[10,1,4]],[0xffffff,1.2,[-9,2,3],[1,6,5]],[0xe8fff3,1,[9,1,-2],[1,7,5]],[0xffe2b0,1,[0,0,10],[5,2,1]]].forEach(([c,i,p,d])=>{const o=new T.Mesh(new T.BoxGeometry(...d),new T.MeshBasicMaterial({color:new T.Color(c).multiplyScalar(i)}));o.position.set(...p);es.add(o)});
+const pm=new T.PMREMGenerator(R);S.environment=pm.fromScene(es,.03).texture;pm.dispose();
+const dot=document.createElement('canvas');dot.width=dot.height=128;{const c=dot.getContext('2d'),gr=c.createRadialGradient(64,64,0,64,64,64);gr.addColorStop(0,'rgba(255,255,255,1)');gr.addColorStop(.35,'rgba(255,255,255,.35)');gr.addColorStop(1,'rgba(255,255,255,0)');c.fillStyle=gr;c.fillRect(0,0,128,128)}
+const dotTex=new T.CanvasTexture(dot);
+function glowAt(p,x,y,z,size,color,op){const o=new T.Sprite(new T.SpriteMaterial({map:dotTex,color,opacity:op,transparent:true,depthWrite:false,fog:false}));o.position.set(x,y,z);o.scale.set(size,size,1);p.add(o);return o}
+const cursor=new T.PointLight(0xffe2ae,.15,9);S.add(cursor);
+const sun=new T.DirectionalLight(0xfff6e8,.45);sun.position.set(4,8,7);S.add(sun);S.add(sun.target);
+sun.castShadow=true;sun.shadow.mapSize.set(1024,1024);Object.assign(sun.shadow.camera,{left:-7,right:7,top:7,bottom:-7});
+const mat=(c,r=.5,m=0,x={})=>new T.MeshStandardMaterial(Object.assign({color:new T.Color(c).convertSRGBToLinear(),roughness:r,metalness:m,envMapIntensity:m>.5?1.1:.45},x));
+const white=mat('#f2f5f1',.35),green=mat('#17714b',.45),deep=mat('#0f3d2e',.6),brass=mat('#e4b866',.28,.75),wood=mat('#6b4428',.65),steel=mat('#cfd8dc',.22,.85),dark=mat('#12233a',.4),amber=new T.MeshPhysicalMaterial({color:new T.Color('#c9741c').convertSRGBToLinear(),roughness:.06,metalness:.15,clearcoat:1,clearcoatRoughness:.05,transparent:true,opacity:.82,envMapIntensity:1.8}),red=mat('#c4483d',.4),blue=mat('#2f6fb0',.4);
+function mesh(g,m,p,x=0,y=0,z=0){const o=new T.Mesh(g,m);o.position.set(x,y,z);o.castShadow=o.receiveShadow=true;p.add(o);return o}
+const box=(w,h,d,m,p,x,y,z)=>mesh(new T.BoxGeometry(w,h,d),m,p,x,y,z);
+const cyl=(a,b,h,m,p,x,y,z)=>mesh(new T.CylinderGeometry(a,b,h,48),m,p,x,y,z);
+const tube=(pts,r,m,p)=>mesh(new T.TubeGeometry(new T.CatmullRomCurve3(pts.map(a=>new T.Vector3(...a))),90,r,14),m,p);
+const floor=mesh(new T.PlaneGeometry(200,60),new T.ShadowMaterial({opacity:.09}),S,30,-2,0);floor.rotation.x=-Math.PI/2;floor.castShadow=false;
+const spin=[],floaters=[];
+function capsule(p,x,y,z,a,b,s=1){const g=new T.Group();g.position.set(x,y,z);g.scale.setScalar(s);p.add(g);
+ [[1,a],[-1,b]].forEach(([d,m])=>{cyl(.17,.17,.34,m,g,0,d*.17,0);mesh(new T.SphereGeometry(.17,32,20),m,g,0,d*.34,0)});
+ g.rotation.set(Math.random()*3,0,Math.random()*3);floaters.push({g,y,o:Math.random()*6});return g}
+
+/* shopfront */
+const shop=new T.Group();S.add(shop);
+box(5.4,4.3,.3,mat('#e3f2e9',.8),shop,0,.15,-1.2);
+[-2.75,2.75].forEach(x=>box(.22,4.5,.5,brass,shop,x,.25,-.9));
+const cols=['#f2f5f1','#7fbf9f','#e4b866','#c4483d','#2f6fb0'].map(c=>mat(c,.5));
+[-.45,.35,1.15].forEach((y,r)=>{box(5,.09,.6,wood,shop,0,y,-.8);for(let x=-2.3,i=r;x<2.3;i++){const w=.24+(i*7%5)*.05,h=.34+(i*3%4)*.08;box(w,h,.3,cols[i*2%5],shop,x+w/2,y+.05+h/2,-.8);x+=w+.09}});
+box(5,1.25,.9,white,shop,0,-1.37,.35);box(5.2,.14,1.1,wood,shop,0,-.68,.35);box(5,.12,.02,green,shop,0,-1.15,.81);
+const sc=document.createElement('canvas');sc.width=1024;sc.height=256;const tex=new T.CanvasTexture(sc);tex.encoding=T.sRGBEncoding;tex.anisotropy=8;
+function sign(){const c=sc.getContext('2d');c.fillStyle='#f6f3e8';c.fillRect(0,0,1024,256);c.strokeStyle='#0f3d2e';c.lineWidth=12;c.strokeRect(20,20,984,216);c.fillStyle='#0f3d2e';c.textAlign='center';c.font="700 98px 'Anek Devanagari',sans-serif";c.fillText('बंसल मेडिकल स्टोर',512,135);c.font="700 44px 'Anek Latin',sans-serif";c.fillText('BANSAL MEDICAL STORE',512,204);tex.needsUpdate=true}
+sign();if(document.fonts)Promise.all([document.fonts.load("700 90px 'Anek Devanagari'",'बंसल'),document.fonts.load("700 44px 'Anek Latin'")]).then(sign,()=>{});
+box(5.6,1.45,.25,brass,shop,0,2.3,-.55);
+const face=new T.Mesh(new T.PlaneGeometry(5.4,1.3),new T.MeshBasicMaterial({map:tex,toneMapped:false}));face.position.set(0,2.3,-.415);shop.add(face);
+const cross=new T.Group();cross.position.set(2.05,.0,.5);shop.add(cross);const glow=mat('#35d68c',.4,0,{emissive:new T.Color('#0c8a4e')});
+box(.6,.2,.16,glow,cross);box(.2,.6,.16,glow,cross);spin.push(cross);cyl(.04,.04,.35,brass,shop,2.05,-.45,.5);
+cyl(.22,.26,.5,amber,shop,-1.8,-.36,.45);cyl(.14,.14,.14,white,shop,-1.8,-.04,.45);
+const lamp=new T.PointLight(0xffd59a,.9,9);lamp.position.set(0,1.4,1.2);shop.add(lamp);
+
+/* marigold toran and festive bulbs */
+const bud=new T.IcosahedronGeometry(.085,1),dummy=new T.Object3D();
+['#ff8a00','#ffc21a'].forEach((c,n)=>{const pts=[];for(let k=0;k<4;k++)for(let j=0;j<=12;j++){if((j>>1)%2!==n)continue;const u=j/12;pts.push([-2.6+(k+u)*1.3,1.6-Math.sin(u*Math.PI)*.28,-.28])}
+ for(const x of[-2.6,0,2.6])for(let j=1;j<7;j++)if(j%2===n)pts.push([x,1.6-j*.13,-.25]);
+ const im=new T.InstancedMesh(bud,mat(c,.8),pts.length);pts.forEach((v,i)=>{dummy.position.set(...v);dummy.rotation.set(i,i*2,0);dummy.updateMatrix();im.setMatrixAt(i,dummy.matrix)});im.castShadow=true;shop.add(im)});
+const bulbs=[];for(let i=0;i<13;i++){const x=-2.7+i*.45,y=3.17+(i%2)*.04;mesh(new T.SphereGeometry(.045,12,8),new T.MeshBasicMaterial({color:0xffdc8a}),shop,x,y,-.4).castShadow=false;bulbs.push(glowAt(shop,x,y,-.35,.45,0xffb84d,.7))}
+
+function label(p,r,h,y,x,z){const c=document.createElement('canvas');c.width=1024;c.height=256;const g=c.getContext('2d');g.fillStyle='#fbf8ee';g.fillRect(0,0,1024,256);g.fillStyle='#0f3d2e';g.textAlign='center';
+ for(const u of[512]){g.font="800 92px 'Anek Latin',sans-serif";g.fillText('BANSAL',u,112);g.font="600 40px 'Anek Latin',sans-serif";g.fillText('Medical Store, Mathura',u,176)}g.fillRect(312,206,400,10);
+ const t=new T.CanvasTexture(c);t.encoding=T.sRGBEncoding;t.anisotropy=8;const o=new T.Mesh(new T.CylinderGeometry(r,r,h,48,1,true,-Math.PI*.6,Math.PI*1.2),new T.MeshStandardMaterial({map:t,roughness:.5}));o.position.set(x,y,z);p.add(o)}
+
+/* product stations */
+function station(i){const g=new T.Group();g.position.x=i*12;S.add(g);cyl(1.8,1.95,.6,white,g,0,-1.7,0);cyl(1.82,1.82,.07,green,g,0,-1.37,0);
+ const item=new T.Group();g.add(item);spin.push(item);const halo=mesh(new T.TorusGeometry(2.5,.025,8,120),green,g,0,.2,-1.4);halo.castShadow=false;glowAt(g,0,.3,-1.8,7,0xbfe8d2,.55);
+ [2.6,3.5].forEach(r=>{const o=mesh(new T.TorusGeometry(r,.012,6,140),green,g,0,-1.98,0);o.rotation.x=Math.PI/2;o.castShadow=false});return[g,item]}
+
+let [g,it]=station(1);
+[[-.55,1.7,.55],[.65,1.25,.42]].forEach(([x,h,r],i)=>{cyl(r,r,h,i?white:amber,it,x,-1.33+h/2,i?.3:-.2);cyl(r*.7,r*.7,.24,i?green:white,it,x,-1.21+h,i?.3:-.2);label(it,r+.012,h*.42,-1.33+h*.45,x,i?.3:-.2)});
+capsule(g,-1.6,.9,.4,red,white);capsule(g,1.5,1.3,0,green,white);capsule(g,.5,1.8,-.4,brass,white,.8);capsule(g,1.7,-.2,.8,blue,white,.8);capsule(g,-1.3,-.3,1.1,brass,green,.7);
+
+[g,it]=station(2);
+tube([[-.6,1.6,0],[-.75,.9,0],[-.3,.3,0],[0,0,0]],.055,steel,it);tube([[.6,1.6,0],[.75,.9,0],[.3,.3,0],[0,0,0]],.055,steel,it);
+tube([[0,0,0],[-.1,-.6,.1],[.35,-1,.2],[1,-.7,.2],[1.05,0,.2]],.095,dark,it);
+[-.6,.6].forEach(x=>mesh(new T.SphereGeometry(.11,24,16),dark,it,x,1.63,0));
+const head=cyl(.42,.42,.18,steel,it,1.05,.22,.2);head.rotation.x=Math.PI/2;cyl(.3,.3,.2,white,head,0,0,0);
+
+[g,it]=station(3);
+box(1.35,2.1,.34,white,it,-.2,-.2,0);box(1.05,.85,.06,dark,it,-.2,.18,.18);
+const lcd=mat('#7ee8b5',.3,0,{emissive:new T.Color('#1b7d55')});[[-.45,.2],[-.3,.3],[-.15,.05],[0,.38],[.15,.2]].forEach(([x,y],i,a)=>{if(i)tube([[a[i-1][0],a[i-1][1],.23],[x,y,.23]],.022,lcd,it)});
+const btn=cyl(.2,.2,.1,green,it,-.2,-.72,.19);btn.rotation.x=Math.PI/2;
+[.9,1.25].forEach((x,i)=>{cyl(.14,.14,1.5,i?blue:white,it,x,-.5,.1);cyl(.155,.155,.3,i?white:red,it,x,.38,.1)});
+
+[g,it]=station(4);
+box(2,1.2,.9,white,it,0,-.75,-.2);box(.55,.16,.03,green,it,0,-.7,.27);box(.16,.55,.03,green,it,0,-.7,.27);tube([[-.4,-.15,-.2],[-.3,.2,-.2],[.3,.2,-.2],[.4,-.15,-.2]],.06,steel,it);
+const roll=cyl(.45,.45,.55,mat('#efe9dc',.95),it,1.15,-.9,.75);roll.rotation.z=Math.PI/2;cyl(.17,.17,.57,wood,roll,0,0,0);
+const tape=mesh(new T.TorusGeometry(.36,.13,18,48),white,it,-1.15,-.85,.75);
+capsule(g,-1.4,1,0,white,blue,.6);capsule(g,1.3,1.2,.2,white,green,.6);
+
+/* drifting light motes */
+const N=innerWidth<860?220:500,pos=new Float32Array(N*3);for(let i=0;i<N;i++)pos.set([Math.random()*58-5,Math.random()*7-2,Math.random()*7-3],i*3);
+const dg=new T.BufferGeometry();dg.setAttribute('position',new T.BufferAttribute(pos,3));
+const motes=new T.Points(dg,new T.PointsMaterial({map:dotTex,color:0xe7a93f,size:.08,transparent:true,opacity:.55,depthWrite:false}));S.add(motes);
+let t0=0;
+function stills(){const g=$('gallery'),imgs=g.querySelectorAll('img');R.setSize(720,540,false);cam.clearViewOffset();cam.aspect=4/3;cam.updateProjectionMatrix();
+ imgs.forEach((im,i)=>{const x=i*12,d=i?9:11;cam.position.set(x,1.1,d);cam.lookAt(x,i?-.1:.35,0);S.fog.near=d+4;S.fog.far=d+18;sun.position.set(x+4,8,7);sun.target.position.set(x,0,0);sun.target.updateMatrixWorld();R.render(S,cam);im.src=R.domElement.toDataURL('image/jpeg',.9)});
+ g.hidden=false;size()}
+
+/* scroll drives the camera */
+const scenes=[...document.querySelectorAll('.scene')];
+const stops=[0,1,2,3,4,2.5,0];
+let last=0,w=0,h=0,cur=0,px=0,py=0,mx=0;
+function size(){w=innerWidth;h=innerHeight;R.setSize(w,h,false);cam.aspect=w/h;
+ if(w>=860)cam.setViewOffset(w,h,-w*.2,0,w,h);else cam.setViewOffset(w,h,0,h*.15,w,h);cam.updateProjectionMatrix()}
+addEventListener('resize',size);size();
+addEventListener('pointermove',e=>{px=e.clientX/innerWidth-.5;py=e.clientY/innerHeight-.5});
+function target(){const c=scrollY+h/2;let i=0;const mid=s=>s.offsetTop+s.offsetHeight/2;while(i<scenes.length-1&&c>mid(scenes[i+1]))i++;
+ if(i>=scenes.length-1)return i;let k=Math.min(1,Math.max(0,(c-mid(scenes[i]))/(mid(scenes[i+1])-mid(scenes[i]))));return i+k*k*(3-2*k)}
+function frame(t){t*=.001;const q=still.matches;const want=target();const dt=Math.min(.5,t-(last||t));last=t;cur+=(want-cur)*(q?1:1-Math.exp(-dt*5));
+ const i=Math.min(Math.floor(cur),stops.length-2),k=cur-i,x=(stops[i]+(stops[i+1]-stops[i])*k)*12;
+ const shopness=Math.max(0,1-Math.abs(x)/12);
+ const fit=Math.max(1,(w>=860?1.15:.72)/(w/h));
+ const dist=(9.5+shopness*4)*Math.min(fit,1.9)*(w<860?1+.22*shopness:1);
+ mx+=((q?0:px)-mx)*.05;
+ t0=t0||t;const intro=q?1:Math.min(1,(t-t0)/2.6),e=1-Math.pow(1-intro,3);
+ cam.position.set(x+mx*2.4+(1-e)*3,1.1-(q?0:py)*1.2+(1-e)*1.6,dist+(1-e)*7);
+ cursor.position.set(x+(q?0:px)*7,1-(q?0:py)*4,2.6);
+ $('bar').style.transform=`scaleX(${Math.min(1,scrollY/Math.max(1,document.documentElement.scrollHeight-h))})`;
+ if(!q){motes.position.y=Math.sin(t*.25)*.3;motes.position.x=Math.sin(t*.1)*.6;bulbs.forEach((b,i)=>b.material.opacity=.55+.25*Math.sin(t*2+i*1.7))}cam.lookAt(x,.25,0);
+ S.fog.near=dist+4;S.fog.far=dist+18;
+ sun.position.set(x+4,8,7);sun.target.position.set(x,0,0);
+ if(!q){spin.forEach(o=>o===cross?o.rotation.y=t*1.2:o.rotation.y=Math.sin(t*.5+o.parent.position.x)*.45);
+  floaters.forEach(f=>{f.g.position.y=f.y+Math.sin(t+f.o)*.12;f.g.rotation.x+=.004})}
+ R.render(S,cam);requestAnimationFrame(frame)}
+(document.fonts?document.fonts.ready:Promise.resolve()).then(()=>setTimeout(()=>{sign();stills()},300));
+requestAnimationFrame(frame);
+})();
+</script>
+
+</body></html>
